@@ -418,6 +418,10 @@ class _WarmBrowser:
                 "--no-default-browser-check",
                 f"--window-size={self.settings.viewport_width},{self.settings.viewport_height}",
             ]
+            if self.settings.browser_no_sandbox:
+                args.append("--no-sandbox")
+            if self.settings.browser_disable_dev_shm:
+                args.append("--disable-dev-shm-usage")
             if self.settings.chrome_executable:
                 kwargs["executable_path"] = self.settings.chrome_executable
             elif self.settings.browser_channel:

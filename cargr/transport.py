@@ -282,6 +282,10 @@ class BrowserTransport:
             args.append("--window-position=-32000,-32000")
         if self.settings.headless:
             args.append("--headless=new")
+        if self.settings.browser_no_sandbox:
+            args.append("--no-sandbox")
+        if self.settings.browser_disable_dev_shm:
+            args.append("--disable-dev-shm-usage")
         args.append("about:blank")
 
         try:
@@ -322,6 +326,10 @@ class BrowserTransport:
 
     async def _launch_playwright_browser(self):
         args = ["--disable-blink-features=AutomationControlled"]
+        if self.settings.browser_no_sandbox:
+            args.append("--no-sandbox")
+        if self.settings.browser_disable_dev_shm:
+            args.append("--disable-dev-shm-usage")
         kwargs: dict[str, Any] = {
             "headless": self.settings.headless,
             "args": args,
