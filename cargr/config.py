@@ -41,6 +41,11 @@ class Settings:
     base_url: str = "https://www.car.gr"
     max_pages: int = 300
 
+    transport: str = "http"
+    warm_headless: bool = True
+    session_path: str | None = None
+    http_timeout_s: float = 30.0
+
     # Browser transport
     browser_channel: str | None = "chrome"
     chrome_executable: str | None = None
@@ -68,21 +73,47 @@ class Settings:
 
     @classmethod
     def from_env(cls) -> "Settings":
+        transport = (
+            (_optional_str_env("CARGR_TRANSPORT", cls.transport) or cls.transport)
+            .strip()
+            .lower()
+        )
+        if transport not in {"http", "browser"}:
+            raise ValueError(
+                f"Invalid CARGR_TRANSPORT={transport!r}; expected 'http' or 'browser'."
+            )
         return cls(
             base_url=_optional_str_env("CARGR_BASE_URL", cls.base_url) or cls.base_url,
             max_pages=_int_env("CARGR_MAX_PAGES", cls.max_pages),
-            browser_channel=_optional_str_env("CARGR_BROWSER_CHANNEL", cls.browser_channel),
-            chrome_executable=_optional_str_env("CARGR_CHROME_EXECUTABLE", cls.chrome_executable),
+            transport=transport,
+            warm_headless=_bool_env("CARGR_WARM_HEADLESS", cls.warm_headless),
+            session_path=_optional_str_env("CARGR_SESSION_PATH", cls.session_path),
+            http_timeout_s=_float_env("CARGR_HTTP_TIMEOUT_S", cls.http_timeout_s),
+            browser_channel=_optional_str_env(
+                "CARGR_BROWSER_CHANNEL", cls.browser_channel
+            ),
+            chrome_executable=_optional_str_env(
+                "CARGR_CHROME_EXECUTABLE", cls.chrome_executable
+            ),
             headless=_bool_env("CARGR_HEADLESS", cls.headless),
             offscreen=_bool_env("CARGR_OFFSCREEN", cls.offscreen),
             locale=_optional_str_env("CARGR_LOCALE", cls.locale) or cls.locale,
-            timezone_id=_optional_str_env("CARGR_TIMEZONE", cls.timezone_id) or cls.timezone_id,
+            timezone_id=_optional_str_env("CARGR_TIMEZONE", cls.timezone_id)
+            or cls.timezone_id,
             viewport_width=_int_env("CARGR_VIEWPORT_WIDTH", cls.viewport_width),
             viewport_height=_int_env("CARGR_VIEWPORT_HEIGHT", cls.viewport_height),
-            browser_timeout_ms=_int_env("CARGR_BROWSER_TIMEOUT_MS", cls.browser_timeout_ms),
-            navigation_timeout_ms=_int_env("CARGR_NAVIGATION_TIMEOUT_MS", cls.navigation_timeout_ms),
-            clearance_timeout_s=_float_env("CARGR_CLEARANCE_TIMEOUT_S", cls.clearance_timeout_s),
-            min_request_interval_s=_float_env("CARGR_MIN_REQUEST_INTERVAL_S", cls.min_request_interval_s),
+            browser_timeout_ms=_int_env(
+                "CARGR_BROWSER_TIMEOUT_MS", cls.browser_timeout_ms
+            ),
+            navigation_timeout_ms=_int_env(
+                "CARGR_NAVIGATION_TIMEOUT_MS", cls.navigation_timeout_ms
+            ),
+            clearance_timeout_s=_float_env(
+                "CARGR_CLEARANCE_TIMEOUT_S", cls.clearance_timeout_s
+            ),
+            min_request_interval_s=_float_env(
+                "CARGR_MIN_REQUEST_INTERVAL_S", cls.min_request_interval_s
+            ),
             max_retries=_int_env("CARGR_MAX_RETRIES", cls.max_retries),
             retry_backoff_s=_float_env("CARGR_RETRY_BACKOFF_S", cls.retry_backoff_s),
             filter_ttl_s=_int_env("CARGR_FILTER_TTL_S", cls.filter_ttl_s),

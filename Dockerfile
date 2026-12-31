@@ -19,7 +19,8 @@ ENV PYTHONUNBUFFERED=1 \
     CARGR_BROWSER_CHANNEL="" \
     CARGR_HEADLESS=false \
     CARGR_OFFSCREEN=true \
-    CARGR_WARM_ON_STARTUP=false
+    CARGR_WARM_ON_STARTUP=false \
+    CARGR_SESSION_PATH=/tmp/cargr/session.json
 
 WORKDIR /app
 

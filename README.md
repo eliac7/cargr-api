@@ -9,7 +9,7 @@ It uses the internal same-origin JSON endpoints that car.gr's own Nuxt frontend 
 - `GET /api/classifieds/{id}/` — listing details
 - `GET /api/classifieds/query/` — search suggestions
 
-Requests are performed inside a real headed Chrome window (moved offscreen by default) via same-origin `fetch()`. Direct HTTP clients and headless browsers are commonly blocked by car.gr / Cloudflare with HTTP 403.
+By default (`CARGR_TRANSPORT=http`) requests go over plain HTTP with a locally persisted session, so **no browser process runs at rest**; a short-lived browser session starts on demand only when car.gr requires it. The original headed/offscreen Chrome transport remains available with `CARGR_TRANSPORT=browser`.
 
 > **Breaking v2:** the old HTML-scraping API (`/api/search`, `/api/car/{id}`) and its response shapes were removed. Search now returns a typed paginated envelope under `/api/v2/...`.
 
@@ -36,8 +36,8 @@ Requests are performed inside a real headed Chrome window (moved offscreen by de
 ## Requirements & Installation
 
 - Python **3.11+** (Docker uses 3.13)
-- A real **Google Chrome** installation (recommended) or Chromium
-- A desktop display so Chrome can run headed. On a headless Linux host use `xvfb-run`.
+- A real **Google Chrome** installation (recommended) or Chromium, used on demand (headless by default - no display or visible window needed)
+- A desktop display is only required for `CARGR_TRANSPORT=browser`. On a headless Linux host use `xvfb-run` for that mode.
 - [`uv`](https://github.com/astral-sh/uv) recommended, or `pip`
 
 ```bash
@@ -72,8 +72,7 @@ Interactive docs: <http://127.0.0.1:8000/docs> · ReDoc: <http://127.0.0.1:8000/
 
 - **car.gr's internal JSON API is undocumented and may change without notice.** These are the endpoints the public website itself uses today.
 - **Automated access is disallowed by car.gr's `robots.txt` for `/api/` and is broadly restricted by its Terms of Service.** This project is an unofficial, private-use/low-volume workaround, not an official API and not legal advice. Respect car.gr's terms, keep request rates low (default minimum interval is 0.8s), cache aggressively, and do not use this for bulk scraping or commercial redistribution.
-- **Direct HTTP clients (`requests`, `curl_cffi`, etc.) and headless browsers get 403 from many networks.** A real headed Chrome window with a fresh temporary profile and offscreen position works from a normal desktop environment. `CARGR_HEADLESS=true` exists but is much more likely to be challenged.
-- **Detail and suggestion endpoints usually require Cloudflare clearance.** After an initial 403/challenge, the transport visits car.gr pages in the browser to obtain clearance and retries automatically.
+- **car.gr / Cloudflare may challenge automated requests at any time** (including revoking an existing session). The transport recovers on its own with a short-lived on-demand browser run, so the first affected request may take ~5-10s longer. Keep volumes low and cache aggressively.
 - **Docker / servers / datacenter IPs:** containers and cloud IPs are commonly blocked by car.gr/Cloudflare. The provided Docker image includes Chromium + Xvfb so it can start, but it is best-effort only; local desktop use with installed Chrome is the supported setup.
 - **Fixed upstream page size:** car.gr returns 24 organic rows per page and accepts pages up to 300. `pagination.total` describes organic results; promoted rows can make `items` longer than `per_page` on page 1. The API reports this honestly rather than pretending `per_page` is adjustable.
 
@@ -110,15 +109,15 @@ curl "http://127.0.0.1:8000/api/v2/cars/filters?condition=used&price-from=5000&p
 
 Each facet contains:
 
-| Field | Meaning |
-| --- | --- |
-| `name` | car.gr facet identifier |
-| `label` | Greek/localised label |
-| `input` | `select`, `range`, `text`, `boolean`, `grouped`, `make_model`, `category`, `postcode_distance` |
-| `accepts` | Query parameter names accepted for this filter (including `-from`/`-to`, aliases) |
-| `multi` | Whether repeated values are allowed |
-| `selected` / `is_selected` | Current selection normalised by car.gr |
-| `options` / `ranges` / `groups` | Allowed values and counts (shape depends on `input`) |
+| Field                           | Meaning                                                                                        |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `name`                          | car.gr facet identifier                                                                        |
+| `label`                         | Greek/localised label                                                                          |
+| `input`                         | `select`, `range`, `text`, `boolean`, `grouped`, `make_model`, `category`, `postcode_distance` |
+| `accepts`                       | Query parameter names accepted for this filter (including `-from`/`-to`, aliases)              |
+| `multi`                         | Whether repeated values are allowed                                                            |
+| `selected` / `is_selected`      | Current selection normalised by car.gr                                                         |
+| `options` / `ranges` / `groups` | Allowed values and counts (shape depends on `input`)                                           |
 
 Always read `/filters` (or `/makes`, `/makes/{id}/models`) rather than guessing make/model/feature IDs. IDs are validated on every search; invalid values return `422`.
 
@@ -142,12 +141,12 @@ GET /api/v2/{vehicle_type}/search
 
 **Control parameters**
 
-| Parameter | Default | Description |
-| --- | --- | --- |
-| `page` | `1` | 1-based page number (maps to car.gr `pg`, max `CARGR_MAX_PAGES` / 300) |
-| `sort` | car.gr default (`dm`) | One of the `sort_fields` values: `dm, pra, prd, cr, popularity, red, rea, ma, mid, mia, pod, poa` |
-| `include_promoted` | `true` | Include promoted placements in `items`. `promoted_count` always reports how many were on the upstream page. |
-| `filters_json` | – | JSON object with additional filters for clients that cannot repeat query parameters. Example: `{"condition":"used","fuel_type":[1,2],"price_from":5000}` |
+| Parameter          | Default               | Description                                                                                                                                              |
+| ------------------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `page`             | `1`                   | 1-based page number (maps to car.gr `pg`, max `CARGR_MAX_PAGES` / 300)                                                                                   |
+| `sort`             | car.gr default (`dm`) | One of the `sort_fields` values: `dm, pra, prd, cr, popularity, red, rea, ma, mid, mia, pod, poa`                                                        |
+| `include_promoted` | `true`                | Include promoted placements in `items`. `promoted_count` always reports how many were on the upstream page.                                              |
+| `filters_json`     | –                     | JSON object with additional filters for clients that cannot repeat query parameters. Example: `{"condition":"used","fuel_type":[1,2],"price_from":5000}` |
 
 **Filter parameters**
 
@@ -204,11 +203,18 @@ curl --get "http://127.0.0.1:8000/api/v2/cars/search" \
       "engine_power_hp": 90,
       "fuel_type": "Βενζίνη",
       "gearbox_type": "Αυτόματο",
-      "location": {"label": "…", "postcode": "14452", "latitude": 38.0, "longitude": 23.8},
-      "seller": {"id": 123, "name": "…", "is_dealer": true},
+      "location": {
+        "label": "…",
+        "postcode": "14452",
+        "latitude": 38.0,
+        "longitude": 23.8
+      },
+      "seller": { "id": 123, "name": "…", "is_dealer": true },
       "is_promoted": true,
-      "promotion": {"is_active": true, "tier": "turbo", "days_remaining": 5},
-      "key_features": [{"key": "mileage", "label": "Χιλιόμετρα", "value": "80.000 Km"}]
+      "promotion": { "is_active": true, "tier": "turbo", "days_remaining": 5 },
+      "key_features": [
+        { "key": "mileage", "label": "Χιλιόμετρα", "value": "80.000 Km" }
+      ]
     }
   ],
   "pagination": {
@@ -221,7 +227,7 @@ curl --get "http://127.0.0.1:8000/api/v2/cars/search" \
     "has_previous": false
   },
   "sort": "pra",
-  "applied_filters": {"condition": ["used"], "fuel_type": ["1", "2"]},
+  "applied_filters": { "condition": ["used"], "fuel_type": ["1", "2"] },
   "promoted_count": 3
 }
 ```
@@ -262,12 +268,12 @@ GET /health
 
 ## Errors
 
-| Status | Meaning |
-| --- | --- |
-| `404` | Listing not found |
-| `422` | Invalid/unknown filter, invalid value, inverted range, missing `make` for `model`, bad `filters_json`, invalid page/sort |
-| `502` | Upstream car.gr returned an unexpected response/error |
-| `503` | Browser transport could not start, Cloudflare/IP block, or challenge did not clear. `Retry-After: 60` on blocked responses. |
+| Status | Meaning                                                                                                                     |
+| ------ | --------------------------------------------------------------------------------------------------------------------------- |
+| `404`  | Listing not found                                                                                                           |
+| `422`  | Invalid/unknown filter, invalid value, inverted range, missing `make` for `model`, bad `filters_json`, invalid page/sort    |
+| `502`  | Upstream car.gr returned an unexpected response/error                                                                       |
+| `503`  | Browser transport could not start, Cloudflare/IP block, or challenge did not clear. `Retry-After: 60` on blocked responses. |
 
 Filter validation errors are detailed:
 
@@ -292,13 +298,13 @@ Filter validation errors are detailed:
 
 In-process TTL cache keyed by vehicle type + validated filters:
 
-| Data | Default TTL | Stale-on-error |
-| --- | --- | --- |
-| Filter schemas / filtered schemas | 3600s | yes |
-| Makes/models | 3600s | yes |
-| Search results | 120s | no |
-| Listing details | 300s | no |
-| Suggestions | 600s | yes |
+| Data                              | Default TTL | Stale-on-error |
+| --------------------------------- | ----------- | -------------- |
+| Filter schemas / filtered schemas | 3600s       | yes            |
+| Makes/models                      | 3600s       | yes            |
+| Search results                    | 120s        | no             |
+| Listing details                   | 300s        | no             |
+| Suggestions                       | 600s        | yes            |
 
 `/filters?refresh=true` bypasses and invalidates filter/model caches for that vehicle type. Search and detail responses that fail are never cached.
 
@@ -308,30 +314,34 @@ In-process TTL cache keyed by vehicle type + validated filters:
 
 Environment variables:
 
-| Variable | Default | Description |
-| --- | --- | --- |
-| `CARGR_BASE_URL` | `https://www.car.gr` | Upstream origin |
-| `CARGR_MAX_PAGES` | `300` | Maximum accepted page number |
-| `CARGR_BROWSER_CHANNEL` | `chrome` | Playwright channel; empty = default Chromium |
-| `CARGR_CHROME_EXECUTABLE` | auto-detect | Explicit Chrome executable path |
-| `CARGR_HEADLESS` | `false` | Keep false; headless is usually challenged |
-| `CARGR_OFFSCREEN` | `true` | Move Chrome window offscreen while keeping it headed |
-| `CARGR_LOCALE` / `CARGR_TIMEZONE` | `el-GR` / `Europe/Athens` | Browser locale/timezone |
-| `CARGR_VIEWPORT_WIDTH` / `CARGR_VIEWPORT_HEIGHT` | `1280` / `900` | Window size |
-| `CARGR_BROWSER_TIMEOUT_MS` | `45000` | Playwright operation timeout |
-| `CARGR_NAVIGATION_TIMEOUT_MS` | `60000` | Page navigation timeout |
-| `CARGR_CLEARANCE_TIMEOUT_S` | `30` | Max wait for Cloudflare page challenge |
-| `CARGR_MIN_REQUEST_INTERVAL_S` | `0.8` | Minimum delay between upstream requests |
-| `CARGR_MAX_RETRIES` | `2` | Retry attempts for challenge/rate-limit/server errors |
-| `CARGR_RETRY_BACKOFF_S` | `2` | Backoff base |
-| `CARGR_FILTER_TTL_S` | `3600` | Filter schema cache TTL |
-| `CARGR_SEARCH_TTL_S` | `120` | Search cache TTL |
-| `CARGR_DETAIL_TTL_S` | `300` | Detail cache TTL |
-| `CARGR_MAKE_TTL_S` | `3600` | Makes/models cache TTL |
-| `CARGR_SUGGEST_TTL_S` | `600` | Suggest cache TTL |
-| `CARGR_CACHE_MAXSIZE` | `512` | Cache entry limit |
-| `CARGR_WARM_ON_STARTUP` | `true` | Warm filter schemas in a background task on startup |
-| `HOST` / `PORT` | `127.0.0.1` / `8000` | Used by `cargr-api` / `cargr.app:run` |
+| Variable                                         | Default                   | Description                                                                                                 |
+| ------------------------------------------------ | ------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `CARGR_TRANSPORT`                                | `http`                    | `http` = plain HTTP at rest with on-demand browser recovery; `browser` = persistent headed/offscreen Chrome |
+| `CARGR_WARM_HEADLESS`                            | `true`                    | Run the on-demand browser headless (no window)                                                              |
+| `CARGR_SESSION_PATH`                             | `~/.cargr/session.json`   | Local session storage                                                                                       |
+| `CARGR_HTTP_TIMEOUT_S`                           | `30`                      | Per-request timeout for the `http` transport                                                                |
+| `CARGR_BASE_URL`                                 | `https://www.car.gr`      | Upstream origin                                                                                             |
+| `CARGR_MAX_PAGES`                                | `300`                     | Maximum accepted page number                                                                                |
+| `CARGR_BROWSER_CHANNEL`                          | `chrome`                  | Playwright channel; empty = default Chromium                                                                |
+| `CARGR_CHROME_EXECUTABLE`                        | auto-detect               | Explicit Chrome executable path                                                                             |
+| `CARGR_HEADLESS`                                 | `false`                   | Headless flag for `CARGR_TRANSPORT=browser`; keep it `false` there                                          |
+| `CARGR_OFFSCREEN`                                | `true`                    | Move Chrome window offscreen while keeping it headed                                                        |
+| `CARGR_LOCALE` / `CARGR_TIMEZONE`                | `el-GR` / `Europe/Athens` | Browser locale/timezone                                                                                     |
+| `CARGR_VIEWPORT_WIDTH` / `CARGR_VIEWPORT_HEIGHT` | `1280` / `900`            | Window size                                                                                                 |
+| `CARGR_BROWSER_TIMEOUT_MS`                       | `45000`                   | Playwright operation timeout                                                                                |
+| `CARGR_NAVIGATION_TIMEOUT_MS`                    | `60000`                   | Page navigation timeout                                                                                     |
+| `CARGR_CLEARANCE_TIMEOUT_S`                      | `30`                      | Max wait for Cloudflare page challenge                                                                      |
+| `CARGR_MIN_REQUEST_INTERVAL_S`                   | `0.8`                     | Minimum delay between upstream requests                                                                     |
+| `CARGR_MAX_RETRIES`                              | `2`                       | Retry attempts for challenge/rate-limit/server errors                                                       |
+| `CARGR_RETRY_BACKOFF_S`                          | `2`                       | Backoff base                                                                                                |
+| `CARGR_FILTER_TTL_S`                             | `3600`                    | Filter schema cache TTL                                                                                     |
+| `CARGR_SEARCH_TTL_S`                             | `120`                     | Search cache TTL                                                                                            |
+| `CARGR_DETAIL_TTL_S`                             | `300`                     | Detail cache TTL                                                                                            |
+| `CARGR_MAKE_TTL_S`                               | `3600`                    | Makes/models cache TTL                                                                                      |
+| `CARGR_SUGGEST_TTL_S`                            | `600`                     | Suggest cache TTL                                                                                           |
+| `CARGR_CACHE_MAXSIZE`                            | `512`                     | Cache entry limit                                                                                           |
+| `CARGR_WARM_ON_STARTUP`                          | `true`                    | Warm filter schemas in a background task on startup                                                         |
+| `HOST` / `PORT`                                  | `127.0.0.1` / `8000`      | Used by `cargr-api` / `cargr.app:run`                                                                       |
 
 ---
 
@@ -344,7 +354,7 @@ docker build -t cargr-api .
 docker run --rm -p 8000:8000 cargr-api
 ```
 
-**Caveat:** Docker/cloud/datacenter IPs and containerized browsers are frequently blocked by car.gr/Cloudflare. The container is provided for convenience, but reliable upstream access generally requires running locally with a real desktop Chrome installation as described above. If upstream is blocked, endpoints return `503` while `/health` still responds.
+**Caveat:** Docker/cloud/datacenter IPs are frequently challenged by car.gr/Cloudflare. With the default transport the container only needs a browser for the occasional on-demand run (headless, session stored at `CARGR_SESSION_PATH=/tmp/cargr/session.json`); `xvfb-run` serves `CARGR_TRANSPORT=browser`. If upstream is blocked, endpoints return `503` while `/health` still responds.
 
 ---
 
@@ -353,7 +363,7 @@ docker run --rm -p 8000:8000 cargr-api
 The app mounts an MCP server over HTTP at `/mcp` using the FastAPI operations (`list_vehicle_types`, `get_vehicle_filters`, `get_vehicle_makes`, `get_vehicle_models`, `search_listings`, `suggest_search_terms`, `get_listing_details`):
 
 ```json
-{"mcpServers":{"cargr-mcp":{"url":"http://127.0.0.1:8000/mcp"}}}
+{ "mcpServers": { "cargr-mcp": { "url": "http://127.0.0.1:8000/mcp" } } }
 ```
 
 AI/tool clients should call `get_vehicle_filters` first to discover valid parameter names, option values, and marker IDs. For tools that cannot easily express repeated query parameters, pass filters through `filters_json`.
@@ -377,7 +387,8 @@ Project layout:
 cargr/
   app.py           FastAPI factory, routes, error mapping, MCP mounting
   service.py       Caching + validation + mapping orchestration
-  transport.py     Real headed Chrome/CDP transport and same-origin fetch
+  transport.py     Persistent headed Chrome/CDP transport and same-origin fetch
+  http_transport.py Plain-HTTP transport with on-demand browser fallback
   client.py        Internal car.gr JSON endpoint client
   filters.py       Facet-derived parameter validation
   mappers.py       Raw JSON → Pydantic models
