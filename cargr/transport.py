@@ -286,6 +286,8 @@ class BrowserTransport:
             args.append("--no-sandbox")
         if self.settings.browser_disable_dev_shm:
             args.append("--disable-dev-shm-usage")
+        if self.settings.browser_disable_crashpad:
+            args.append("--disable-crashpad-for-testing")
         args.append("about:blank")
 
         try:
@@ -330,6 +332,8 @@ class BrowserTransport:
             args.append("--no-sandbox")
         if self.settings.browser_disable_dev_shm:
             args.append("--disable-dev-shm-usage")
+        if self.settings.browser_disable_crashpad:
+            args.append("--disable-crashpad-for-testing")
         kwargs: dict[str, Any] = {
             "headless": self.settings.headless,
             "args": args,

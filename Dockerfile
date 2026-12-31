@@ -17,12 +17,14 @@ FROM python:3.13-slim-bookworm
 
 ENV PYTHONUNBUFFERED=1 \
     PATH="/app/.venv/bin:$PATH" \
+    HOME=/home/appuser \
     PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
     CARGR_BROWSER_CHANNEL="" \
     CARGR_HEADLESS=false \
     CARGR_OFFSCREEN=true \
     CARGR_BROWSER_NO_SANDBOX=true \
     CARGR_BROWSER_DISABLE_DEV_SHM=true \
+    CARGR_BROWSER_DISABLE_CRASHPAD=true \
     CARGR_WARM_ON_STARTUP=false \
     CARGR_SESSION_PATH=/data/session.json
 
@@ -43,7 +45,7 @@ COPY main.py ./
 COPY cargr ./cargr
 
 RUN groupadd -r appuser && useradd -r -g appuser appuser && \
-    install -d -o appuser -g appuser /data && \
+    install -d -o appuser -g appuser /data /home/appuser && \
     chown -R appuser:appuser /app && \
     chmod -R a+rX /ms-playwright
 

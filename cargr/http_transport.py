@@ -422,6 +422,8 @@ class _WarmBrowser:
                 args.append("--no-sandbox")
             if self.settings.browser_disable_dev_shm:
                 args.append("--disable-dev-shm-usage")
+            if self.settings.browser_disable_crashpad:
+                args.append("--disable-crashpad-for-testing")
             if self.settings.chrome_executable:
                 kwargs["executable_path"] = self.settings.chrome_executable
             elif self.settings.browser_channel:

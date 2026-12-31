@@ -53,6 +53,7 @@ class Settings:
     offscreen: bool = True
     browser_no_sandbox: bool = False
     browser_disable_dev_shm: bool = False
+    browser_disable_crashpad: bool = False
     locale: str = "el-GR"
     timezone_id: str = "Europe/Athens"
     viewport_width: int = 1280
@@ -104,6 +105,9 @@ class Settings:
             ),
             browser_disable_dev_shm=_bool_env(
                 "CARGR_BROWSER_DISABLE_DEV_SHM", cls.browser_disable_dev_shm
+            ),
+            browser_disable_crashpad=_bool_env(
+                "CARGR_BROWSER_DISABLE_CRASHPAD", cls.browser_disable_crashpad
             ),
             locale=_optional_str_env("CARGR_LOCALE", cls.locale) or cls.locale,
             timezone_id=_optional_str_env("CARGR_TIMEZONE", cls.timezone_id)

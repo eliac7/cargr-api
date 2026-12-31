@@ -328,6 +328,7 @@ Environment variables:
 | `CARGR_OFFSCREEN`                                | `true`                    | Move Chrome window offscreen while keeping it headed                                                        |
 | `CARGR_BROWSER_NO_SANDBOX`                       | `false` (Docker: `true`)  | Pass `--no-sandbox` to Chromium (needed in containers where userns/sandbox is restricted)                    |
 | `CARGR_BROWSER_DISABLE_DEV_SHM`                  | `false` (Docker: `true`)  | Pass `--disable-dev-shm-usage` to Chromium                                                                  |
+| `CARGR_BROWSER_DISABLE_CRASHPAD`                 | `false` (Docker: `true`)  | Pass `--disable-crashpad-for-testing` to avoid crashpad handler failures in containers                      |
 | `CARGR_LOCALE` / `CARGR_TIMEZONE`                | `el-GR` / `Europe/Athens` | Browser locale/timezone                                                                                     |
 | `CARGR_VIEWPORT_WIDTH` / `CARGR_VIEWPORT_HEIGHT` | `1280` / `900`            | Window size                                                                                                 |
 | `CARGR_BROWSER_TIMEOUT_MS`                       | `45000`                   | Playwright operation timeout                                                                                |
