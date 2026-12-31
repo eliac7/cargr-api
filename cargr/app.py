@@ -35,6 +35,12 @@ from .vehicle_types import VehicleType
 
 logger = logging.getLogger(__name__)
 
+# Uvicorn configures only its own loggers, so without a root handler the
+# cargr INFO/WARNING records would fall through to logging's bare lastResort
+# output (INFO dropped entirely). Keep pytest's own handlers if present.
+if not logging.getLogger().handlers:
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(name)s: %(message)s")
+
 _FILTERS_JSON_DESCRIPTION = (
     "Optional JSON object with additional filters, useful for MCP clients or URLs that cannot "
     "easily express repeated query parameters. Example: "
@@ -121,6 +127,7 @@ def create_app(service: CarGrService | None = None, settings: Settings | None = 
 
     @app.exception_handler(CarGrBlockedError)
     async def _blocked_handler(_request: Request, exc: CarGrBlockedError):
+        logger.warning("Request blocked upstream: %s", exc)
         return JSONResponse(
             status_code=503,
             content={"detail": str(exc)},
@@ -129,6 +136,7 @@ def create_app(service: CarGrService | None = None, settings: Settings | None = 
 
     @app.exception_handler(CarGrTransportError)
     async def _transport_handler(_request: Request, exc: CarGrTransportError):
+        logger.warning("Transport error: %s", exc)
         return JSONResponse(status_code=503, content={"detail": str(exc)})
 
     @app.exception_handler(CarGrUpstreamError)

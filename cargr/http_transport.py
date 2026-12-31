@@ -231,7 +231,8 @@ class HttpTransport:
                             warmed = True
                             try:
                                 await self._ensure_warm_session()
-                            except CarGrBlockedError:
+                            except CarGrBlockedError as exc:
+                                logger.warning("Clearance warm-up blocked: %s", exc)
                                 raise
                             except Exception as exc:
                                 logger.warning("Clearance warm-up failed: %s", exc)
@@ -315,6 +316,9 @@ class HttpTransport:
     async def _ensure_warm_session(self) -> None:
         if self._warm_browser is not None and self._warm_browser.alive:
             return
+        logger.info(
+            "Clearance warm-up starting (headless=%s)", self.settings.warm_headless
+        )
         browser = _WarmBrowser(self.settings)
         await browser.start()
         try:
@@ -346,7 +350,11 @@ class HttpTransport:
                 "is unavailable, so the request could not be completed."
             )
         raw = await browser.fetch(path)
-        return interpret_browser_response(raw, path)
+        try:
+            return interpret_browser_response(raw, path)
+        except CarGrBlockedError as exc:
+            logger.warning("In-browser fetch still blocked for %s: %s", path, exc)
+            raise
 
 
 def interpret_browser_response(raw: dict[str, Any], path: str) -> JsonResponse:
@@ -530,6 +538,7 @@ class _WarmBrowser:
 
         loop = asyncio.get_running_loop()
         deadline = loop.time() + self.settings.clearance_timeout_s
+        challenge_seen = False
         while loop.time() < deadline:
             try:
                 state = await page.evaluate(
@@ -545,13 +554,20 @@ class _WarmBrowser:
             body = str(state.get("body") or "")
             lowered = f"{title}\n{body}".lower()
             is_challenge = any(marker in lowered for marker in _CHALLENGE_MARKERS)
+            if is_challenge and not challenge_seen:
+                challenge_seen = True
+                logger.info(
+                    "Challenge page seen at %s; waiting up to %.0fs for it to clear",
+                    url,
+                    self.settings.clearance_timeout_s,
+                )
             if not is_challenge and any(marker in lowered for marker in _IP_BLOCK_MARKERS):
                 raise CarGrBlockedError(
                     "car.gr blocked this IP/browser session while loading a page.",
                     blocked_ip=True,
                 )
             if not is_challenge and title:
-                logger.debug("Warm-up page settled: %s", title)
+                logger.info("Warm-up page settled: %s", title)
                 return
             await asyncio.sleep(0.8)
 
