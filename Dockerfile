@@ -5,31 +5,41 @@ ENV UV_COMPILE_BYTECODE=1 \
 
 WORKDIR /app
 
-COPY pyproject.toml ./
+COPY pyproject.toml README.md main.py ./
+COPY cargr ./cargr
 
-RUN --mount=type=cache,target=/root/.cache/uv \
-    uv venv /app/.venv && \
-    uv pip install -r pyproject.toml
+RUN uv venv /app/.venv && \
+    uv pip install --python /app/.venv/bin/python .
 
 FROM python:3.13-slim-bookworm
 
 ENV PYTHONUNBUFFERED=1 \
-    PATH="/app/.venv/bin:$PATH"
+    PATH="/app/.venv/bin:$PATH" \
+    PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
+    CARGR_BROWSER_CHANNEL="" \
+    CARGR_HEADLESS=false \
+    CARGR_OFFSCREEN=true \
+    CARGR_WARM_ON_STARTUP=false
 
 WORKDIR /app
 
-RUN groupadd -r appuser && useradd -r -g appuser appuser
-
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    curl \
+    xvfb \
+    ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=builder /app/.venv /app/.venv
 
-COPY . .
+RUN /app/.venv/bin/playwright install --with-deps chromium
+
+COPY main.py ./
+COPY cargr ./cargr
+
+RUN groupadd -r appuser && useradd -r -g appuser appuser && \
+    chown -R appuser:appuser /app
 
 USER appuser
 
 EXPOSE 8000
 
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]
+CMD ["xvfb-run", "-a", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]

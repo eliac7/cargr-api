@@ -33,11 +33,12 @@ Thumbs.db
 .gitignore
 
 # -- Project Specific --
-# Don't copy local databases or logs
+# Don't copy local databases, logs, or test fixtures
 *.sqlite
 *.db
 *.log
 local_settings.py
+tests/
 
 # -- Docker --
 Dockerfile

@@ -1,0 +1,817 @@
+{
+  "status": 200,
+  "took_ms": 34,
+  "data": {
+    "consent": null,
+    "seo_url": "https://www.car.gr/classifieds/bikes/view/59781210-piaggio-sfera-125",
+    "classified": {
+      "title_parts": {
+        "make": "Piaggio",
+        "model": "Sfera 125",
+        "category": null,
+        "year": 1996,
+        "variant": null
+      },
+      "id": 59781210,
+      "tags": [],
+      "price": {
+        "value": "500 €",
+        "extra": {
+          "raw_price": 500,
+          "raw_price_from": null,
+          "raw_price_to": null,
+          "without_vat": false,
+          "foreign_numbers": false,
+          "debatable": false,
+          "ask_price": false,
+          "raw_price_wholesale": null,
+          "raw_price_parked_raw": null,
+          "price_parked": null
+        }
+      },
+      "price_per_unit": null,
+      "title": "Piaggio Sfera 125 1996",
+      "photos": {
+        "native": {
+          "covers": {
+            "n": "https://static.car.gr/59781210_0_n.jpg",
+            "m": "https://static.car.gr/59781210_0_m.jpg",
+            "v": "https://static.car.gr/59781210_0_v.jpg",
+            "b": "https://static.car.gr/59781210_0_b.jpg",
+            "z": "https://static.car.gr/59781210_0_z.jpg"
+          },
+          "native": {
+            "values": [
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "0",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_0_n.jpg",
+                  "m": "/59781210_0_m.jpg",
+                  "v": "/59781210_0_v.jpg",
+                  "b": "/59781210_0_b.jpg",
+                  "z": "/59781210_0_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "1",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_1_n.jpg",
+                  "m": "/59781210_1_m.jpg",
+                  "v": "/59781210_1_v.jpg",
+                  "b": "/59781210_1_b.jpg",
+                  "z": "/59781210_1_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "2",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_2_n.jpg",
+                  "m": "/59781210_2_m.jpg",
+                  "v": "/59781210_2_v.jpg",
+                  "b": "/59781210_2_b.jpg",
+                  "z": "/59781210_2_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "3",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_3_n.jpg",
+                  "m": "/59781210_3_m.jpg",
+                  "v": "/59781210_3_v.jpg",
+                  "b": "/59781210_3_b.jpg",
+                  "z": "/59781210_3_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "4",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_4_n.jpg",
+                  "m": "/59781210_4_m.jpg",
+                  "v": "/59781210_4_v.jpg",
+                  "b": "/59781210_4_b.jpg",
+                  "z": "/59781210_4_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "5",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/59781210_5_n.jpg",
+                  "m": "/59781210_5_m.jpg",
+                  "v": "/59781210_5_v.jpg",
+                  "b": "/59781210_5_b.jpg",
+                  "z": "/59781210_5_z.jpg"
+                }
+              }
+            ]
+          },
+          "panoramic": {
+            "values": []
+          },
+          "user_photos": [],
+          "knowledgebase_photos": []
+        }
+      },
+      "photos_compact": {
+        "native": {
+          "photos": [
+            {
+              "url": "https://static.car.gr/59781210_0_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/59781210_1_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/59781210_2_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/59781210_3_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/59781210_4_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/59781210_5_{size}.jpg",
+              "title": null
+            }
+          ],
+          "sizes": [
+            "n",
+            "b",
+            "m",
+            "z",
+            "v"
+          ]
+        },
+        "panoramic": {
+          "photos": [],
+          "sizes": []
+        },
+        "user_photos": {
+          "photos": [],
+          "sizes": []
+        },
+        "knowledgebase_photos": {
+          "photos": [],
+          "sizes": []
+        },
+        "no_photo": "https://static-cz.car.gr/static/images/classifieds/no_photo.png"
+      },
+      "videos": [],
+      "specifications": [
+        {
+          "label": "Μάρκα - μοντέλο",
+          "value": "Piaggio Sfera 125",
+          "name": "makemodel"
+        },
+        {
+          "label": "Κατάσταση",
+          "value": "Μεταχειρισμένο",
+          "name": "condition"
+        },
+        {
+          "label": "Τιμή",
+          "value": "500 €",
+          "raw_value": 500,
+          "name": "price",
+          "extra": {
+            "raw_price": 500,
+            "without_vat": null,
+            "foreign_numbers": null,
+            "debatable": false
+          }
+        },
+        {
+          "label": "Κατηγορία",
+          "value": [
+            {
+              "category": {
+                "id": 15224,
+                "human_name_plural": "Roller / Scooter"
+              },
+              "search": {
+                "seo_url": "/classifieds/bikes/?category=15224"
+              }
+            }
+          ],
+          "name": "category"
+        },
+        {
+          "label": "Χρονολογία",
+          "value": "1 / 1996",
+          "name": "registration"
+        },
+        {
+          "label": "Χιλιόμετρα",
+          "value": "60.000 χλμ",
+          "name": "mileage"
+        },
+        {
+          "label": "Καύσιμο",
+          "value": "Βενζίνη",
+          "name": "fuel_type",
+          "extra": {
+            "is_electric": false
+          }
+        },
+        {
+          "label": "Κυβικά",
+          "value": "125 cc",
+          "name": "engine_size"
+        },
+        {
+          "label": "Ιπποδύναμη",
+          "value": "9 hp",
+          "name": "engine_power"
+        },
+        {
+          "label": "Σασμάν",
+          "value": "Αυτόματο",
+          "name": "gearbox_type"
+        },
+        {
+          "label": "Χρώμα",
+          "value": "Μπλε (Ματ)",
+          "name": "exterior_color"
+        },
+        {
+          "label": "ΚΤΕΟ μέχρι",
+          "value": "9 / 2028",
+          "name": "kteo"
+        },
+        {
+          "label": "Τέλη κυκλοφορίας",
+          "value": "22 €",
+          "name": "circulation_tax"
+        }
+      ],
+      "key_features": [
+        {
+          "key": "registration",
+          "label": "Χρονολογία",
+          "value": "1 / 1996",
+          "extra": null
+        },
+        {
+          "key": "mileage",
+          "label": "Χιλιόμετρα",
+          "value": "60.000 χλμ",
+          "extra": null
+        },
+        {
+          "key": "fuel_type",
+          "label": "Καύσιμο",
+          "value": "Βενζίνη",
+          "extra": {
+            "is_electric": false
+          }
+        },
+        {
+          "key": "engine_size",
+          "label": "Κυβικά",
+          "value": "125 cc",
+          "extra": null
+        },
+        {
+          "key": "engine_power",
+          "label": "Ιπποδύναμη",
+          "value": "9 hp",
+          "extra": null
+        },
+        {
+          "key": "gearbox_type",
+          "label": "Σασμάν",
+          "value": "Αυτόματο",
+          "extra": null
+        },
+        {
+          "key": "category",
+          "label": "Κατηγορία",
+          "value": "Roller / Scooter",
+          "extra": {
+            "category_tags": [
+              "category:24",
+              "bike",
+              "vehicle",
+              "classifieds"
+            ],
+            "category_ids": [
+              20001,
+              15000,
+              15002,
+              15224
+            ]
+          }
+        }
+      ],
+      "category_ids": [
+        20001,
+        15000,
+        15002,
+        15224
+      ],
+      "finance": null,
+      "extras": [],
+      "offertype": "sale",
+      "condition": {
+        "value": "Μεταχειρισμένο",
+        "is_new": false,
+        "is_used": true
+      },
+      "description": {
+        "format": "text",
+        "language": "el",
+        "content": "Piaggio sfera 125 τετράχρονο πωλείται σε καλή κατάσταση. Απολύτως λειτουργικό και οικονομικό και ότι πρέπει στην κίνηση. Το πουλάω σε αυτή την τιμή λόγω αγοράς άλλου."
+      },
+      "discount": null,
+      "states": {
+        "is_hidden": false,
+        "is_deleted": false,
+        "is_removed": false,
+        "is_non_public": false,
+        "is_unlisted": null,
+        "unlisted_cause_of_vpn": null,
+        "is_ghosted": false,
+        "is_dealers_only_cause_foreign": false,
+        "dealers_only": false
+      },
+      "deleted_date": null,
+      "thumbs_patterns": {
+        "urls": [
+          "https://static.car.gr/59781210_0_{size}.jpg",
+          "https://static.car.gr/59781210_1_{size}.jpg",
+          "https://static.car.gr/59781210_2_{size}.jpg",
+          "https://static.car.gr/59781210_3_{size}.jpg",
+          "https://static.car.gr/59781210_4_{size}.jpg",
+          "https://static.car.gr/59781210_5_{size}.jpg"
+        ],
+        "count": 6
+      },
+      "hidden_date": null,
+      "automatic_deletion_date": null,
+      "parts_for_vehicle": {
+        "args": {
+          "category": 711,
+          "q": "Piaggio Sfera 125"
+        },
+        "label": "Ανταλλακτικά για αυτό το όχημα",
+        "seo_url": "/parts/711/motosykletwn.html/?category=711&q=Piaggio Sfera 125"
+      },
+      "crashed": false,
+      "certificates": null,
+      "catalogue_shops": [],
+      "external_link": null,
+      "trades": {
+        "categories": null,
+        "only_trades": false
+      },
+      "price_check": {
+        "last_check": "2026-12-28 15:26:18",
+        "price_is_ok": true,
+        "current_price": 500
+      },
+      "ai_insights": null,
+      "location": null,
+      "similar_searches": [
+        {
+          "name": "Roller / Scooter στην περιοχή Αθήνα κεντρική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15224
+            },
+            {
+              "name": "location2",
+              "value": 4308
+            },
+            {
+              "name": "vtype",
+              "value": "bike"
+            }
+          ],
+          "seo_url": "/classifieds/bikes/?category=15224&location2=4308",
+          "total": null
+        },
+        {
+          "name": "Μοτοσυκλέτες στην περιοχή Αθήνα κεντρική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15002
+            },
+            {
+              "name": "location2",
+              "value": 4308
+            },
+            {
+              "name": "vtype",
+              "value": "bike"
+            }
+          ],
+          "seo_url": "/classifieds/bikes/?category=15002&location2=4308",
+          "total": null
+        },
+        {
+          "name": "Roller / Scooter στην περιοχή Αττική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15224
+            },
+            {
+              "name": "location2",
+              "value": 3
+            },
+            {
+              "name": "vtype",
+              "value": "bike"
+            }
+          ],
+          "seo_url": "/classifieds/bikes/?category=15224&location2=3",
+          "total": null
+        },
+        {
+          "name": "Μοτοσυκλέτες στην περιοχή Αττική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15002
+            },
+            {
+              "name": "location2",
+              "value": 3
+            },
+            {
+              "name": "vtype",
+              "value": "bike"
+            }
+          ],
+          "seo_url": "/classifieds/bikes/?category=15002&location2=3",
+          "total": null
+        }
+      ],
+      "seo": {
+        "item_prop": "motorcycle",
+        "item_type": "https://schema.org/Motorcycle",
+        "name": null
+      },
+      "seo_json_ld": {
+        "@context": "https://schema.org",
+        "@type": "Motorcycle",
+        "name": "Piaggio Sfera 125 1996",
+        "image": [
+          "https://static.car.gr/59781210_0_z.jpg",
+          "https://static.car.gr/59781210_1_z.jpg",
+          "https://static.car.gr/59781210_2_z.jpg",
+          "https://static.car.gr/59781210_3_z.jpg",
+          "https://static.car.gr/59781210_4_z.jpg",
+          "https://static.car.gr/59781210_5_z.jpg"
+        ],
+        "model": "Sfera 125",
+        "mileageFromOdometer": {
+          "@type": "QuantitativeValue",
+          "value": 60000,
+          "unitText": "km"
+        },
+        "fuelType": "Βενζίνη",
+        "vehicleTransmission": "Αυτόματο",
+        "manufacturer": "Piaggio",
+        "brand": {
+          "@type": "Brand",
+          "name": "Piaggio"
+        },
+        "vehicleModelDate": "1996",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "price": 500,
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://www.car.gr/classifieds/bikes/view/59781210-piaggio-sfera-125",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 500,
+            "priceCurrency": "EUR",
+            "valueAddedTaxIncluded": "https://schema.org/True"
+          },
+          "seller": {
+            "@type": "Organization",
+            "name": "Ιδιώτης"
+          }
+        }
+      },
+      "similar_classifieds": {
+        "args": {
+          "offer_type": "sale",
+          "crashed": "f",
+          "registration-from": 1993,
+          "registration-to": 1999,
+          "price-from": 5,
+          "price-to": 575,
+          "make": 13881,
+          "model": 18802,
+          "media_types": "photo",
+          "category": 15002
+        },
+        "label": "Παρόμοιες αγγελίες",
+        "seo_url": "/used-bikes/piaggio.html?category=15002&crashed=f&make=13881&media_types=photo&model=18802&offer_type=sale&price-from=5&price-to=575.0&registration-from=1993&registration-to=1999"
+      },
+      "other_classifieds": {
+        "args": {
+          "category": 15002,
+          "profile": "l4qcow"
+        },
+        "label": "Αγγελίες χρήστη",
+        "seo_url": "/user/l4qcow/oximata/bike/?category=15002&profile=l4qcow"
+      },
+      "leasing": null,
+      "model_trims": {},
+      "loan_calculators": [
+        {
+          "name": "tbi",
+          "loan_type": "auto-loan",
+          "extra_loan_info": {}
+        },
+        {
+          "name": "alpha",
+          "loan_type": "alpha-consumer-loan",
+          "extra_loan_info": {}
+        },
+        {
+          "name": "piraeus",
+          "loan_type": "piraeus-consumer-loan",
+          "extra_loan_info": {}
+        }
+      ],
+      "short_videos": [],
+      "compare": {
+        "is_comparable": true,
+        "is_in_comparison": false
+      },
+      "external_certificates": null,
+      "extra_specifications": [
+        {
+          "label": "Τελευταία αλλαγή",
+          "name": "modified",
+          "value": "2026-12-31 00:06:09"
+        },
+        {
+          "label": "Εμφανίσεις αγγελίας",
+          "name": "views",
+          "value": 74
+        },
+        {
+          "label": "Σύνδεσμος",
+          "name": "link",
+          "value": "https://www.car.gr/59781210"
+        }
+      ]
+    },
+    "insurance": {
+      "available": true
+    },
+    "promotion": {
+      "active_promotion": {
+        "available": true,
+        "cost": 390,
+        "is_promoted": true,
+        "tier_days": 7,
+        "tier": "turbo",
+        "expires": "2027-01-05 15:57:29",
+        "started": "2026-12-29 15:57:29",
+        "days_remaining": 5,
+        "elapsed_percentage": 0.1913658498693783
+      },
+      "available": true,
+      "previous_promotions_count": 0,
+      "preferred_payment": "stripe"
+    },
+    "seller": {
+      "type": "Guest",
+      "only_contact_via_messages": false,
+      "id": 721239,
+      "tags": [],
+      "name": "ΛΕΩΝΙΔΑΣ",
+      "address": "ΝΕΑ ΦΙΛΑΔΕΛΦΕΙΑ Ν. ΑΤΤΙΚΗΣ 14342",
+      "location": {
+        "postcode": "14342",
+        "city": "ΝΕΑ ΦΙΛΑΔΕΛΦΕΙΑ",
+        "sublocation": null,
+        "country": "ΕΛΛΑΔΑ",
+        "country_code": "GR",
+        "prefecture": "Ν. ΑΤΤΙΚΗΣ",
+        "region": {
+          "id": 3,
+          "name": "Αττική",
+          "parent": {
+            "id": 1,
+            "name": "Ελλάδα",
+            "parent": null,
+            "code": "gr",
+            "telephone_code": 30,
+            "telephone_validator": "^(800|801|2[0-9]{2}|69[0-9])[0-9]{7}$",
+            "has_postcodes": true,
+            "postcode_validator": "^\\d{5}$"
+          }
+        },
+        "pretty_name": "ΝΕΑ ΦΙΛΑΔΕΛΦΕΙΑ 14342",
+        "long_pretty_name": "ΝΕΑ ΦΙΛΑΔΕΛΦΕΙΑ Ν. ΑΤΤΙΚΗΣ 14342"
+      },
+      "telephone1": null,
+      "telephone2": null,
+      "extra_telephone": null,
+      "extra_name": null,
+      "show_more_classifieds_from_user": true,
+      "has_public_telephone": true,
+      "verification": {
+        "credit_card_verified": false,
+        "telephone_verified": false
+      },
+      "classifieds_count": 1,
+      "avatar": null,
+      "avatar_rectangular": null,
+      "cdt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFzc2lmaWVkX2lkIjo1OTc4MTIxMCwiaXAiOiI3OS4xMzAuMTMxLjIxMCIsImFzbiI6IjY3OTkiLCJ1c2VyX2FnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1OS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiaWF0IjoxNzk4NjczOTkyLCJleHAiOjE3OTkyNzg3OTIsInVzZXJfaWQiOiJjejY2MmVmYzVhMTYyZTQyMzNhZjEzMGQwNjE5ZGMwMzY2In0.BU53n4ilKW7ymPAETOmHd6sgeS5cGOgj3uwkIuv0e0c",
+      "can_receive_messages": true
+    },
+    "sale_requests": {
+      "registration_to": 1997,
+      "registration_from": 1995,
+      "mileage_to": 60000,
+      "fuel_type_id": "1",
+      "damage": false,
+      "automatic": true,
+      "model_id": 18802,
+      "make_id": 13881,
+      "category": 15002,
+      "has_request": false,
+      "sale_request_id": null,
+      "pending_sale_request_id": null,
+      "expiration_date": null,
+      "active_sale_request_status": null
+    },
+    "ads_targetings": [
+      {
+        "name": "category",
+        "value": [
+          20001,
+          15000,
+          15002,
+          15224
+        ]
+      },
+      {
+        "name": "make",
+        "value": [
+          13881
+        ]
+      },
+      {
+        "name": "model",
+        "value": [
+          18802
+        ]
+      },
+      {
+        "name": "offertype",
+        "value": [
+          "sale"
+        ]
+      },
+      {
+        "name": "condition",
+        "value": [
+          [
+            "used"
+          ]
+        ]
+      },
+      {
+        "name": "fuel_type",
+        "value": [
+          "1"
+        ]
+      }
+    ],
+    "ads": {
+      "disabled": false
+    },
+    "message_info": {
+      "unread_messages_count": 0,
+      "total_threads_count": 0,
+      "total_messages_count": 0,
+      "disabled_messages": false
+    },
+    "stats": {
+      "modified": "2026-12-31 00:06:09",
+      "views": 74
+    },
+    "price_history_available": false,
+    "statistics": null,
+    "touch": {
+      "cost": 3,
+      "available": true
+    },
+    "transport_requests": {
+      "available": true,
+      "category_supported": false,
+      "pickup_postcode": "14342",
+      "pickup_area": "Νεα φιλαδελφεια"
+    },
+    "current_user": {
+      "is_parked": false
+    }
+  },
+  "_page": {
+    "breadcrumbs": [
+      {
+        "url": "/quick-search/vehicles/",
+        "text": "Αναζήτηση",
+        "icon": null
+      },
+      {
+        "url": "/classifieds/bikes/?category=15002",
+        "text": "Μοτοσυκλέτες",
+        "icon": null
+      },
+      {
+        "url": "/used-bikes/piaggio.html?category=15002&make=13881&model=18802&registration=1996",
+        "text": "Piaggio Sfera 125 '96",
+        "icon": null
+      }
+    ],
+    "metadata": [
+      {
+        "property": "og:title",
+        "content": "Piaggio Sfera 125 1996 - Car.gr"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.car.gr/classifieds/bikes/view/59781210-piaggio-sfera-125"
+      },
+      {
+        "property": "og:image",
+        "content": "https://static.car.gr/59781210_0_b.jpg"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Car.gr"
+      },
+      {
+        "property": "og:description",
+        "content": "Χρονολογία: 1 / 1996 Χιλιόμετρα: 60.000 χλμ Καύσιμο: Βενζίνη Κυβικά: 125 cc Ιπποδύναμη: 9 hp Σασμάν: Αυτόματο Κατηγορία: Roller / Scooter Τιμή: 500 € Περιγραφή: Piaggi..."
+      },
+      {
+        "property": "og:keywords",
+        "content": "Piaggio Sfera 125 1996,Roller / Scooter,Μοτοσυκλέτα,Οχήματα,Αγγελίες"
+      },
+      {
+        "name": "image",
+        "content": "https://static.car.gr/59781210_0_b.jpg"
+      },
+      {
+        "name": "description",
+        "content": "Χρονολογία: 1 / 1996 Χιλιόμετρα: 60.000 χλμ Καύσιμο: Βενζίνη Κυβικά: 125 cc Ιπποδύναμη: 9 hp Σασμάν: Αυτόματο Κατηγορία: Roller / Scooter Τιμή: 500 € Περιγραφή: Piaggi..."
+      },
+      {
+        "name": "title",
+        "content": "Piaggio Sfera 125 1996 - Car.gr"
+      },
+      {
+        "name": "keywords",
+        "content": "Piaggio Sfera 125 1996,Roller / Scooter,Μοτοσυκλέτα,Οχήματα,Αγγελίες"
+      },
+      {
+        "name": "url",
+        "content": "https://www.car.gr/classifieds/bikes/view/59781210-piaggio-sfera-125"
+      }
+    ],
+    "title": "Piaggio Sfera 125 1996"
+  }
+}

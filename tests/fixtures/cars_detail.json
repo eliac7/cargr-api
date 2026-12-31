@@ -1,0 +1,1190 @@
+{
+  "status": 200,
+  "took_ms": 27,
+  "data": {
+    "consent": null,
+    "seo_url": "https://www.car.gr/classifieds/cars/view/52698153-volvo-xc-90",
+    "classified": {
+      "title_parts": {
+        "make": "Volvo",
+        "model": "XC 90",
+        "category": null,
+        "year": 2021,
+        "variant": null
+      },
+      "id": 52698153,
+      "tags": [],
+      "price": {
+        "value": "46.500 €",
+        "extra": {
+          "raw_price": 46500,
+          "raw_price_from": null,
+          "raw_price_to": null,
+          "without_vat": false,
+          "foreign_numbers": false,
+          "debatable": false,
+          "ask_price": false,
+          "raw_price_wholesale": null,
+          "raw_price_parked_raw": 45000,
+          "price_parked": null
+        }
+      },
+      "price_per_unit": null,
+      "title": "Volvo XC 90 2021",
+      "photos": {
+        "native": {
+          "covers": {
+            "n": "https://static.car.gr/52698153_b_n.jpg",
+            "m": "https://static.car.gr/52698153_b_m.jpg",
+            "v": "https://static.car.gr/52698153_b_v.jpg",
+            "b": "https://static.car.gr/52698153_b_b.jpg",
+            "z": "https://static.car.gr/52698153_b_z.jpg"
+          },
+          "native": {
+            "values": [
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "b",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_b_n.jpg",
+                  "m": "/52698153_b_m.jpg",
+                  "v": "/52698153_b_v.jpg",
+                  "b": "/52698153_b_b.jpg",
+                  "z": "/52698153_b_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "e",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_e_n.jpg",
+                  "m": "/52698153_e_m.jpg",
+                  "v": "/52698153_e_v.jpg",
+                  "b": "/52698153_e_b.jpg",
+                  "z": "/52698153_e_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "c",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_c_n.jpg",
+                  "m": "/52698153_c_m.jpg",
+                  "v": "/52698153_c_v.jpg",
+                  "b": "/52698153_c_b.jpg",
+                  "z": "/52698153_c_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "d",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_d_n.jpg",
+                  "m": "/52698153_d_m.jpg",
+                  "v": "/52698153_d_v.jpg",
+                  "b": "/52698153_d_b.jpg",
+                  "z": "/52698153_d_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "9",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_9_n.jpg",
+                  "m": "/52698153_9_m.jpg",
+                  "v": "/52698153_9_v.jpg",
+                  "b": "/52698153_9_b.jpg",
+                  "z": "/52698153_9_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "a",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_a_n.jpg",
+                  "m": "/52698153_a_m.jpg",
+                  "v": "/52698153_a_v.jpg",
+                  "b": "/52698153_a_b.jpg",
+                  "z": "/52698153_a_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "1",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_1_n.jpg",
+                  "m": "/52698153_1_m.jpg",
+                  "v": "/52698153_1_v.jpg",
+                  "b": "/52698153_1_b.jpg",
+                  "z": "/52698153_1_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "2",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_2_n.jpg",
+                  "m": "/52698153_2_m.jpg",
+                  "v": "/52698153_2_v.jpg",
+                  "b": "/52698153_2_b.jpg",
+                  "z": "/52698153_2_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "4",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_4_n.jpg",
+                  "m": "/52698153_4_m.jpg",
+                  "v": "/52698153_4_v.jpg",
+                  "b": "/52698153_4_b.jpg",
+                  "z": "/52698153_4_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "5",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_5_n.jpg",
+                  "m": "/52698153_5_m.jpg",
+                  "v": "/52698153_5_v.jpg",
+                  "b": "/52698153_5_b.jpg",
+                  "z": "/52698153_5_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "6",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_6_n.jpg",
+                  "m": "/52698153_6_m.jpg",
+                  "v": "/52698153_6_v.jpg",
+                  "b": "/52698153_6_b.jpg",
+                  "z": "/52698153_6_z.jpg"
+                }
+              },
+              {
+                "host": "https://static.car.gr",
+                "title": null,
+                "name": "8",
+                "extension": "jpg",
+                "sizes": {
+                  "n": "/52698153_8_n.jpg",
+                  "m": "/52698153_8_m.jpg",
+                  "v": "/52698153_8_v.jpg",
+                  "b": "/52698153_8_b.jpg",
+                  "z": "/52698153_8_z.jpg"
+                }
+              }
+            ]
+          },
+          "panoramic": {
+            "values": []
+          },
+          "user_photos": [],
+          "knowledgebase_photos": []
+        }
+      },
+      "photos_compact": {
+        "native": {
+          "photos": [
+            {
+              "url": "https://static.car.gr/52698153_b_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_e_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_c_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_d_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_9_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_a_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_1_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_2_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_4_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_5_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_6_{size}.jpg",
+              "title": null
+            },
+            {
+              "url": "https://static.car.gr/52698153_8_{size}.jpg",
+              "title": null
+            }
+          ],
+          "sizes": [
+            "n",
+            "b",
+            "m",
+            "z",
+            "v"
+          ]
+        },
+        "panoramic": {
+          "photos": [],
+          "sizes": []
+        },
+        "user_photos": {
+          "photos": [],
+          "sizes": []
+        },
+        "knowledgebase_photos": {
+          "photos": [],
+          "sizes": []
+        },
+        "no_photo": "https://static-cz.car.gr/static/images/classifieds/no_photo.png"
+      },
+      "videos": [],
+      "specifications": [
+        {
+          "label": "Μάρκα - μοντέλο",
+          "value": "Volvo XC 90",
+          "name": "makemodel"
+        },
+        {
+          "label": "Κατάσταση",
+          "value": "Μεταχειρισμένο",
+          "name": "condition"
+        },
+        {
+          "label": "Τιμή",
+          "value": "46.500 €",
+          "raw_value": 46500,
+          "name": "price",
+          "extra": {
+            "raw_price": 46500,
+            "without_vat": null,
+            "foreign_numbers": null,
+            "debatable": false
+          }
+        },
+        {
+          "label": "Κατηγορία",
+          "value": [
+            {
+              "category": {
+                "id": 15218,
+                "human_name_plural": "Suv / Crossover / 4x4"
+              },
+              "search": {
+                "seo_url": "/classifieds/cars/?category=15218"
+              }
+            }
+          ],
+          "name": "category"
+        },
+        {
+          "label": "Χρονολογία",
+          "value": "1 / 2021",
+          "name": "registration"
+        },
+        {
+          "label": "Χιλιόμετρα",
+          "value": "92.000 χλμ",
+          "name": "mileage"
+        },
+        {
+          "label": "Καύσιμο",
+          "value": "Υβριδικό πετρέλαιο",
+          "name": "fuel_type",
+          "extra": {
+            "is_electric": false
+          }
+        },
+        {
+          "label": "Κυβικά",
+          "value": "1.969 cc",
+          "name": "engine_size"
+        },
+        {
+          "label": "Ιπποδύναμη",
+          "value": "235 hp",
+          "name": "engine_power"
+        },
+        {
+          "label": "Σασμάν",
+          "value": "Αυτόματο",
+          "name": "gearbox_type"
+        },
+        {
+          "label": "Χρώμα",
+          "value": "Γκρι (Μεταλλικό)",
+          "name": "exterior_color"
+        },
+        {
+          "label": "Χρώμα εσωτερικού",
+          "value": "Μαύρο",
+          "name": "interior_color"
+        },
+        {
+          "label": "Επένδυση σαλονιού",
+          "value": "Δέρμα",
+          "name": "interior_type"
+        },
+        {
+          "label": "ΚΤΕΟ μέχρι",
+          "value": "1 / 2028",
+          "name": "kteo"
+        },
+        {
+          "label": "Μέγεθος ζάντας",
+          "value": "21 ίντσες",
+          "name": "rim_size"
+        },
+        {
+          "label": "Πινακίδα",
+          "value": "Ζυγή",
+          "name": "number_plate_ending"
+        },
+        {
+          "label": "Σύνολο κατόχων",
+          "value": "1",
+          "name": "previous_owners"
+        },
+        {
+          "label": "Πόρτες",
+          "value": "4",
+          "name": "doors"
+        },
+        {
+          "label": "Θέσεις επιβατών",
+          "value": "7",
+          "name": "seats"
+        }
+      ],
+      "key_features": [
+        {
+          "key": "registration",
+          "label": "Χρονολογία",
+          "value": "1 / 2021",
+          "extra": null
+        },
+        {
+          "key": "mileage",
+          "label": "Χιλιόμετρα",
+          "value": "92.000 χλμ",
+          "extra": null
+        },
+        {
+          "key": "fuel_type",
+          "label": "Καύσιμο",
+          "value": "Υβριδικό πετρέλαιο",
+          "extra": {
+            "is_electric": false
+          }
+        },
+        {
+          "key": "engine_size",
+          "label": "Κυβικά",
+          "value": "1.969 cc",
+          "extra": null
+        },
+        {
+          "key": "engine_power",
+          "label": "Ιπποδύναμη",
+          "value": "235 hp",
+          "extra": null
+        },
+        {
+          "key": "doors",
+          "label": "Πόρτες",
+          "value": "4",
+          "extra": null
+        },
+        {
+          "key": "gearbox_type",
+          "label": "Σασμάν",
+          "value": "Αυτόματο",
+          "extra": null
+        },
+        {
+          "key": "category",
+          "label": "Κατηγορία",
+          "value": "Suv / Crossover / 4x4",
+          "extra": {
+            "category_tags": [
+              "4x4_jeep_suv",
+              "car",
+              "vehicle",
+              "classifieds"
+            ],
+            "category_ids": [
+              20001,
+              15000,
+              15001,
+              15218
+            ]
+          }
+        }
+      ],
+      "category_ids": [
+        20001,
+        15000,
+        15001,
+        15218
+      ],
+      "finance": null,
+      "extras": [
+        {
+          "key": 412,
+          "value": "ABS",
+          "name": "abs"
+        },
+        {
+          "key": 901,
+          "value": "Adaptive cruise control (acc)",
+          "name": "acc"
+        },
+        {
+          "key": 843,
+          "value": "Android auto",
+          "name": "android_auto"
+        },
+        {
+          "key": 846,
+          "value": "Apple carplay",
+          "name": "apple_carplay"
+        },
+        {
+          "key": 427,
+          "value": "Bluetooth",
+          "name": "bluetooth"
+        },
+        {
+          "key": 439,
+          "value": "Cruise control",
+          "name": "cruise_control"
+        },
+        {
+          "key": 848,
+          "value": "Hill assist",
+          "name": "hill_assist"
+        },
+        {
+          "key": 459,
+          "value": "Immobilizer",
+          "name": "immobilizer"
+        },
+        {
+          "key": 463,
+          "value": "Isofix -παιδικά καθίσματα",
+          "name": "isofix_children_seats"
+        },
+        {
+          "key": 465,
+          "value": "Keyless",
+          "name": "keyless"
+        },
+        {
+          "key": 885,
+          "value": "Lane assist",
+          "name": "lane_assist"
+        },
+        {
+          "key": 471,
+          "value": "Navigation - GPS",
+          "name": "gps"
+        },
+        {
+          "key": 476,
+          "value": "Parktronic",
+          "name": "parktronic"
+        },
+        {
+          "key": 504,
+          "value": "TV / camera",
+          "name": "tv_camera"
+        },
+        {
+          "key": 851,
+          "value": "USB",
+          "name": "usb"
+        },
+        {
+          "key": 1148,
+          "value": "Αβαφο",
+          "name": "extra:844"
+        },
+        {
+          "key": 513,
+          "value": "Αισθητήρας βροχής",
+          "name": "rain_sensor"
+        },
+        {
+          "key": 554,
+          "value": "Αντικλεπτικό GPS",
+          "name": "anti_theft_system_gps"
+        },
+        {
+          "key": 561,
+          "value": "Ατρακάριστο",
+          "name": "never_crashed"
+        },
+        {
+          "key": 596,
+          "value": "Δερμάτινα καθίσματα",
+          "name": "leather_seats"
+        },
+        {
+          "key": 636,
+          "value": "Ζάντες αλουμινίου",
+          "name": "alumium_rims"
+        },
+        {
+          "key": 640,
+          "value": "Ηλεκτρικά καθίσματα",
+          "name": "power_seats"
+        },
+        {
+          "key": 642,
+          "value": "Ηλεκτρικά παράθυρα",
+          "name": "power_windows"
+        },
+        {
+          "key": 647,
+          "value": "Ηλεκτρικοί καθρέφτες",
+          "name": "power_mirrors"
+        },
+        {
+          "key": 651,
+          "value": "Θερμαινόμενα καθίσματα",
+          "name": "heated_seats"
+        },
+        {
+          "key": 670,
+          "value": "Κάμερα οπισθοπορείας",
+          "name": "rear_view_camera"
+        },
+        {
+          "key": 660,
+          "value": "Καθίσματα 7 +",
+          "name": "seats_7+"
+        },
+        {
+          "key": 682,
+          "value": "Κεντρικό κλείδωμα",
+          "name": "central_locking"
+        },
+        {
+          "key": 694,
+          "value": "Κλιματισμός (A/C)",
+          "name": "aircondition(a_c)"
+        },
+        {
+          "key": 700,
+          "value": "Κοτσαδόρος",
+          "name": "hitch"
+        },
+        {
+          "key": 715,
+          "value": "Μη καπνιστή",
+          "name": "nonsmoker"
+        },
+        {
+          "key": 733,
+          "value": "Οροφή ηλεκτρική / ηλίου",
+          "name": "electric_sunroof"
+        },
+        {
+          "key": 735,
+          "value": "Οροφή πανοραμική",
+          "name": "panoramic_roof"
+        },
+        {
+          "key": 749,
+          "value": "Προβολείς ομίχλης",
+          "name": "fog_lights"
+        },
+        {
+          "key": 775,
+          "value": "Συναγερμός",
+          "name": "alarm"
+        },
+        {
+          "key": 777,
+          "value": "Σύστημα μη σύγκρουσης",
+          "name": "collision_avoidance_system"
+        },
+        {
+          "key": 802,
+          "value": "Τιμόνι πολλών χρήσεων",
+          "name": "multi_purpose_steering_wheel"
+        },
+        {
+          "key": 811,
+          "value": "Υδραυλικό τιμόνι",
+          "name": "power_steering"
+        },
+        {
+          "key": 818,
+          "value": "Υπολογιστής ταξιδιού",
+          "name": "trip_computer"
+        },
+        {
+          "key": 825,
+          "value": "Φώτα LED",
+          "name": "led_lights"
+        },
+        {
+          "key": 830,
+          "value": "Φώτα που στρίβουν",
+          "name": "steering_lights"
+        }
+      ],
+      "offertype": "sale",
+      "condition": {
+        "value": "Μεταχειρισμένο",
+        "is_new": false,
+        "is_used": true
+      },
+      "description": {
+        "format": "text",
+        "language": "el",
+        "content": "Πωλείται Volvo XC90 Momentum Pro B5 AWD Mild Hybrid Diesel 235hp, πρώτης κυκλοφορίας 12/2020, με 92.000 χλμ.                                                                      Το αυτοκίνητο είναι 7 θέσιο, ατρακάριστο και σε άριστη κατάσταση, με πλήρες ιστορικό συντήρησης αποκλειστικά στην επίσημη αντιπροσωπεία Volvo. Τα περισσότερα χιλιόμετρα έχουν πραγματοποιηθεί σε ταξίδια. Είναι full extra και διαθέτει, μεταξύ άλλων, πανοραμική ηλιοροφή, ηλεκτρικό αναδιπλούμενο κοτσαδόρο, πλυστικα φανων, προβολεις ομιχλης, μεμβρανες Lumar, συναγερμό Pandora Elite με Bluetooth (αξίας περίπου 1.300 €), ζάντες 21”. ΕΛΑΣΤΙΚΑ Bridgestone Turanza 6 ολοκαίνουργια τοποθετημένα 16/11/2026 και καινούργια AGM μπαταρία. Επίσης πρόσφατα τοποθετημένα αμορτισέρ KONI Special Active αυτορυθμιζόμενα, που προσφέρουν εξαιρετική άνεση και οδική συμπεριφορά. Αποκλειστικά και μόνο BP Ultimate Diesel από το ίδιο πρατήριο. Αλλαγή λαδιών κάθε 6 μήνες και γενικότερα προληπτική συντήρηση, ως πάγια φιλοσοφία του ιδιοκτήτη. Περισσότερες λεπτομέρειες τηλεφωνικά.                                                                                                                ΔΕΝ ΥΠΑΡΧΕΙ ΑΛΛΟ ΠΙΟ ΑΡΙΣΤΑ ΣΥΝΤΗΡΗΜΕΝΟ.                                                                                                                                                                                                  Το μεγάλο Service ιμάντες, τεντωτηρες, ρουλεμαν, αντλία νερού, θερμοστατης (προληπτικα), υγρά αυτόματου, βαλβολίνες διαφορικών και τετρακίνησης κτλ κτλ κτλ τα πάντα όλα έγιναν προληπτικά στις 92000 !                                                                                                                                                                                                                                        Το αμάξι δεν χρειάζεται ούτε ευρώ για συντήρηση εκτός από τα λαδάκια του για τα επόμενα 100000 χλμ !                                                                                                                                                                                                                                                              ΟΧΙ  Παζάρια , Ανταλλαγές και Εμποροι.                                                                                                                                                                                                                                 Δεκτός κάθε τεχνικός έλεγχος στην επίσημη αντιπροσωπεία Volvo ή σε συνεργείο της επιλογής του αγοραστή."
+      },
+      "discount": null,
+      "states": {
+        "is_hidden": false,
+        "is_deleted": false,
+        "is_removed": false,
+        "is_non_public": false,
+        "is_unlisted": null,
+        "unlisted_cause_of_vpn": null,
+        "is_ghosted": false,
+        "is_dealers_only_cause_foreign": false,
+        "dealers_only": false
+      },
+      "deleted_date": null,
+      "thumbs_patterns": {
+        "urls": [
+          "https://static.car.gr/52698153_b_{size}.jpg",
+          "https://static.car.gr/52698153_e_{size}.jpg",
+          "https://static.car.gr/52698153_c_{size}.jpg",
+          "https://static.car.gr/52698153_d_{size}.jpg",
+          "https://static.car.gr/52698153_9_{size}.jpg",
+          "https://static.car.gr/52698153_a_{size}.jpg",
+          "https://static.car.gr/52698153_1_{size}.jpg",
+          "https://static.car.gr/52698153_2_{size}.jpg",
+          "https://static.car.gr/52698153_4_{size}.jpg",
+          "https://static.car.gr/52698153_5_{size}.jpg",
+          "https://static.car.gr/52698153_6_{size}.jpg",
+          "https://static.car.gr/52698153_8_{size}.jpg"
+        ],
+        "count": 12
+      },
+      "hidden_date": null,
+      "automatic_deletion_date": null,
+      "parts_for_vehicle": {
+        "args": {
+          "category": 77,
+          "q": "Volvo XC 90"
+        },
+        "label": "Ανταλλακτικά για αυτό το όχημα",
+        "seo_url": "/parts/77/aftokinitwn.html/?category=77&q=Volvo XC 90"
+      },
+      "crashed": false,
+      "certificates": null,
+      "catalogue_shops": [],
+      "external_link": null,
+      "trades": {
+        "categories": null,
+        "only_trades": false
+      },
+      "price_check": {
+        "last_check": "2026-12-24 12:17:04",
+        "price_is_ok": true,
+        "market_price": 49000,
+        "current_price": 46500,
+        "price_divergence_percentage": -5
+      },
+      "ai_insights": {
+        "summary": "Volvo XC90 Momentum Pro B5 AWD Mild Hybrid Diesel 235 ίππων, με αυτόματο κιβώτιο, επτά θέσεις και μεταλλικό γκρι χρώμα. Διαθέτει δερμάτινο εσωτερικό, πανοραμική οροφή, ζάντες 21”, πλοήγηση, Apple CarPlay, Android Auto, προσαρμοζόμενο cruise control και κάμερα οπισθοπορείας. Ένα πολυτελές SUV με τετρακίνηση και πλούσιο εξοπλισμό.",
+        "cons": [
+          "Δεν αναφέρεται δυνατότητα χρηματοδότησης."
+        ],
+        "pros": [
+          "Επταθέσια διάταξη και τετρακίνηση AWD.",
+          "Πλούσιος εξοπλισμός με πανοραμική οροφή και δερμάτινο σαλόνι.",
+          "Apple CarPlay, Android Auto και σύστημα πλοήγησης.",
+          "Προσαρμοζόμενο cruise control, υποβοήθηση λωρίδας και αποφυγή σύγκρουσης.",
+          "Πρόσφατα τοποθετημένα ελαστικά Bridgestone και μπαταρία AGM.",
+          "Πλήρες ιστορικό συντήρησης σε επίσημη αντιπροσωπεία Volvo."
+        ]
+      },
+      "location": null,
+      "similar_searches": [
+        {
+          "name": "Suv / Crossover / 4x4 στην περιοχή Πειραιάς",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15218
+            },
+            {
+              "name": "location2",
+              "value": 4310
+            },
+            {
+              "name": "vtype",
+              "value": "car"
+            }
+          ],
+          "seo_url": "/classifieds/cars/?category=15218&location2=4310",
+          "total": null
+        },
+        {
+          "name": "Αυτοκίνητα στην περιοχή Πειραιάς",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15001
+            },
+            {
+              "name": "location2",
+              "value": 4310
+            },
+            {
+              "name": "vtype",
+              "value": "car"
+            }
+          ],
+          "seo_url": "/classifieds/cars/?category=15001&location2=4310",
+          "total": null
+        },
+        {
+          "name": "Suv / Crossover / 4x4 στην περιοχή Αττική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15218
+            },
+            {
+              "name": "location2",
+              "value": 3
+            },
+            {
+              "name": "vtype",
+              "value": "car"
+            }
+          ],
+          "seo_url": "/classifieds/cars/?category=15218&location2=3",
+          "total": null
+        },
+        {
+          "name": "Αυτοκίνητα στην περιοχή Αττική",
+          "search_args": [
+            {
+              "name": "category",
+              "value": 15001
+            },
+            {
+              "name": "location2",
+              "value": 3
+            },
+            {
+              "name": "vtype",
+              "value": "car"
+            }
+          ],
+          "seo_url": "/classifieds/cars/?category=15001&location2=3",
+          "total": null
+        }
+      ],
+      "seo": {
+        "item_prop": null,
+        "item_type": null,
+        "name": null
+      },
+      "seo_json_ld": {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "name": "Volvo XC 90 2021",
+        "image": [
+          "https://static.car.gr/52698153_b_z.jpg",
+          "https://static.car.gr/52698153_e_z.jpg",
+          "https://static.car.gr/52698153_c_z.jpg",
+          "https://static.car.gr/52698153_d_z.jpg",
+          "https://static.car.gr/52698153_9_z.jpg",
+          "https://static.car.gr/52698153_a_z.jpg",
+          "https://static.car.gr/52698153_1_z.jpg",
+          "https://static.car.gr/52698153_2_z.jpg",
+          "https://static.car.gr/52698153_4_z.jpg",
+          "https://static.car.gr/52698153_5_z.jpg",
+          "https://static.car.gr/52698153_6_z.jpg",
+          "https://static.car.gr/52698153_8_z.jpg"
+        ],
+        "model": "XC 90",
+        "mileageFromOdometer": {
+          "@type": "QuantitativeValue",
+          "value": 92000,
+          "unitText": "km"
+        },
+        "fuelType": "Υβριδικό πετρέλαιο",
+        "vehicleTransmission": "Αυτόματο",
+        "vehicleSeatingCapacity": 7,
+        "manufacturer": "Volvo",
+        "brand": {
+          "@type": "Brand",
+          "name": "Volvo"
+        },
+        "vehicleModelDate": "2021",
+        "vehicleInteriorColor": "Μαύρο",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "price": 46500,
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://www.car.gr/classifieds/cars/view/52698153-volvo-xc-90",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 46500,
+            "priceCurrency": "EUR",
+            "valueAddedTaxIncluded": "https://schema.org/True"
+          },
+          "seller": {
+            "@type": "Organization",
+            "name": "Ιδιώτης"
+          }
+        }
+      },
+      "similar_classifieds": {
+        "args": {
+          "offer_type": "sale",
+          "crashed": "f",
+          "registration-from": 2018,
+          "registration-to": 2024,
+          "price-from": 5,
+          "price-to": 53475,
+          "make": 13007,
+          "model": 15004,
+          "media_types": "photo",
+          "category": 15001
+        },
+        "label": "Παρόμοιες αγγελίες",
+        "seo_url": "/used-cars/volvo/xc_90.html?category=15001&crashed=f&make=13007&media_types=photo&model=15004&offer_type=sale&price-from=5&price-to=53475.0&registration-from=2018&registration-to=2024"
+      },
+      "other_classifieds": {
+        "args": {
+          "category": 15001,
+          "profile": "gseme2"
+        },
+        "label": "Αγγελίες χρήστη",
+        "seo_url": "/user/gseme2/oximata/car/?category=15001&profile=gseme2"
+      },
+      "leasing": null,
+      "model_trims": {},
+      "loan_calculators": [
+        {
+          "name": "tbi",
+          "loan_type": "auto-loan",
+          "extra_loan_info": {}
+        },
+        {
+          "name": "alpha",
+          "loan_type": "alpha-consumer-loan",
+          "extra_loan_info": {}
+        },
+        {
+          "name": "piraeus",
+          "loan_type": "piraeus-consumer-loan",
+          "extra_loan_info": {}
+        }
+      ],
+      "short_videos": [],
+      "compare": {
+        "is_comparable": true,
+        "is_in_comparison": false
+      },
+      "external_certificates": null,
+      "extra_specifications": [
+        {
+          "label": "Τελευταία αλλαγή",
+          "name": "modified",
+          "value": "2026-12-31 00:04:26"
+        },
+        {
+          "label": "Εμφανίσεις αγγελίας",
+          "name": "views",
+          "value": 2382
+        },
+        {
+          "label": "Σύνδεσμος",
+          "name": "link",
+          "value": "https://www.car.gr/52698153"
+        }
+      ]
+    },
+    "insurance": {
+      "available": true
+    },
+    "promotion": {
+      "active_promotion": {
+        "available": true,
+        "cost": 590,
+        "is_promoted": true,
+        "tier_days": 7,
+        "tier": "turbo",
+        "expires": "2026-12-31 13:07:25",
+        "started": "2026-12-24 13:07:25",
+        "days_remaining": 0,
+        "elapsed_percentage": 0.9223516440029762
+      },
+      "available": true,
+      "previous_promotions_count": 7,
+      "preferred_payment": "stripe"
+    },
+    "seller": {
+      "type": "Guest",
+      "only_contact_via_messages": false,
+      "id": 103183,
+      "tags": [],
+      "name": "KOS. XARHS",
+      "address": "ΠΕΙΡΑΙΑΣ 18536",
+      "location": {
+        "postcode": "18536",
+        "city": "ΠΕΙΡΑΙΑΣ",
+        "sublocation": null,
+        "country": "ΕΛΛΑΔΑ",
+        "country_code": "GR",
+        "prefecture": "Ν. ΑΤΤΙΚΗΣ",
+        "region": {
+          "id": 3,
+          "name": "Αττική",
+          "parent": {
+            "id": 1,
+            "name": "Ελλάδα",
+            "parent": null,
+            "code": "gr",
+            "telephone_code": 30,
+            "telephone_validator": "^(800|801|2[0-9]{2}|69[0-9])[0-9]{7}$",
+            "has_postcodes": true,
+            "postcode_validator": "^\\d{5}$"
+          }
+        },
+        "pretty_name": "ΠΕΙΡΑΙΑΣ 18536",
+        "long_pretty_name": "ΠΕΙΡΑΙΑΣ 18536"
+      },
+      "telephone1": null,
+      "telephone2": null,
+      "extra_telephone": null,
+      "extra_name": null,
+      "show_more_classifieds_from_user": true,
+      "has_public_telephone": true,
+      "verification": {
+        "credit_card_verified": false,
+        "telephone_verified": false
+      },
+      "classifieds_count": 1,
+      "avatar": null,
+      "avatar_rectangular": null,
+      "cdt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGFzc2lmaWVkX2lkIjo1MjY5ODE1MywiaXAiOiI3OS4xMzAuMTMxLjIxMCIsImFzbiI6IjY3OTkiLCJ1c2VyX2FnZW50IjoiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1OS4wLjAuMCBTYWZhcmkvNTM3LjM2IiwiaWF0IjoxNzk4NjczOTkxLCJleHAiOjE3OTkyNzg3OTEsInVzZXJfaWQiOiJjejY2MmVmYzVhMTYyZTQyMzNhZjEzMGQwNjE5ZGMwMzY2In0.m3gzMblkRVAS8KCcZBUNYkFnbM-SKrApMD2AHdeIUxE",
+      "can_receive_messages": true
+    },
+    "sale_requests": {
+      "registration_to": 2022,
+      "registration_from": 2020,
+      "mileage_to": 90000,
+      "fuel_type_id": "10",
+      "damage": false,
+      "automatic": true,
+      "model_id": 15004,
+      "make_id": 13007,
+      "category": 15001,
+      "has_request": false,
+      "sale_request_id": null,
+      "pending_sale_request_id": null,
+      "expiration_date": null,
+      "active_sale_request_status": null
+    },
+    "ads_targetings": [
+      {
+        "name": "category",
+        "value": [
+          20001,
+          15000,
+          15001,
+          15218
+        ]
+      },
+      {
+        "name": "make",
+        "value": [
+          13007
+        ]
+      },
+      {
+        "name": "model",
+        "value": [
+          15004
+        ]
+      },
+      {
+        "name": "offertype",
+        "value": [
+          "sale"
+        ]
+      },
+      {
+        "name": "condition",
+        "value": [
+          [
+            "used"
+          ]
+        ]
+      },
+      {
+        "name": "fuel_type",
+        "value": [
+          "10"
+        ]
+      }
+    ],
+    "ads": {
+      "disabled": false
+    },
+    "message_info": {
+      "unread_messages_count": 0,
+      "total_threads_count": 0,
+      "total_messages_count": 0,
+      "disabled_messages": false
+    },
+    "stats": {
+      "modified": "2026-12-31 00:04:26",
+      "views": 2382
+    },
+    "price_history_available": false,
+    "statistics": null,
+    "touch": {
+      "cost": 5,
+      "available": true
+    },
+    "transport_requests": {
+      "available": true,
+      "category_supported": true,
+      "pickup_postcode": "18536",
+      "pickup_area": "Πειραιας"
+    },
+    "current_user": {
+      "is_parked": false
+    }
+  },
+  "_page": {
+    "breadcrumbs": [
+      {
+        "url": "/quick-search/vehicles/",
+        "text": "Αναζήτηση",
+        "icon": null
+      },
+      {
+        "url": "/classifieds/cars/?category=15001",
+        "text": "Αυτοκίνητα",
+        "icon": null
+      },
+      {
+        "url": "/used-cars/volvo/xc_90/2021.html?category=15001&make=13007&model=15004&registration=2021",
+        "text": "Volvo XC 90 '21",
+        "icon": null
+      }
+    ],
+    "metadata": [
+      {
+        "property": "og:title",
+        "content": "Volvo XC 90 2021 - Car.gr"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.car.gr/classifieds/cars/view/52698153-volvo-xc-90"
+      },
+      {
+        "property": "og:image",
+        "content": "https://static.car.gr/52698153_b_b.jpg"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Car.gr"
+      },
+      {
+        "property": "og:description",
+        "content": "Χρονολογία: 1 / 2021 Χιλιόμετρα: 92.000 χλμ Καύσιμο: Υβριδικό πετρέλαιο Κυβικά: 1.969 cc Ιπποδύναμη: 235 hp Πόρτες: 4 Σασμάν: Αυτόματο Κατηγορία: Suv / Crossover / 4x4..."
+      },
+      {
+        "property": "og:keywords",
+        "content": "Volvo XC 90 2021,Suv / Crossover / 4x4,Αυτοκίνητο,Οχήματα,Αγγελίες"
+      },
+      {
+        "name": "image",
+        "content": "https://static.car.gr/52698153_b_b.jpg"
+      },
+      {
+        "name": "description",
+        "content": "Χρονολογία: 1 / 2021 Χιλιόμετρα: 92.000 χλμ Καύσιμο: Υβριδικό πετρέλαιο Κυβικά: 1.969 cc Ιπποδύναμη: 235 hp Πόρτες: 4 Σασμάν: Αυτόματο Κατηγορία: Suv / Crossover / 4x4..."
+      },
+      {
+        "name": "title",
+        "content": "Volvo XC 90 2021 - Car.gr"
+      },
+      {
+        "name": "keywords",
+        "content": "Volvo XC 90 2021,Suv / Crossover / 4x4,Αυτοκίνητο,Οχήματα,Αγγελίες"
+      },
+      {
+        "name": "url",
+        "content": "https://www.car.gr/classifieds/cars/view/52698153-volvo-xc-90"
+      }
+    ],
+    "title": "Volvo XC 90 2021"
+  }
+}

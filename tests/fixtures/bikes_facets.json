@@ -1,0 +1,6714 @@
+{
+  "status": 200,
+  "took_ms": 22,
+  "data": {
+    "sort_fields": [
+      {
+        "order": 0.1,
+        "value": "dm",
+        "values": [
+          "dm",
+          "modified"
+        ],
+        "name": "Τελευταία αλλαγή",
+        "direction": "desc",
+        "selected": true
+      },
+      {
+        "order": 1,
+        "value": "pra",
+        "values": [
+          "pra"
+        ],
+        "name": "Φθηνά πρώτα",
+        "direction": "asc",
+        "selected": false
+      },
+      {
+        "order": 2,
+        "value": "prd",
+        "values": [
+          "prd"
+        ],
+        "name": "Ακριβά πρώτα",
+        "direction": "desc",
+        "selected": false
+      },
+      {
+        "order": 3,
+        "value": "cr",
+        "values": [
+          "cr",
+          "created"
+        ],
+        "name": "Καταχώριση",
+        "direction": "desc",
+        "selected": false
+      },
+      {
+        "order": 3.1,
+        "direction": "desc",
+        "value": "popularity",
+        "values": [
+          "popularity"
+        ],
+        "name": "Δημοφιλή",
+        "selected": false
+      },
+      {
+        "order": 5,
+        "value": "red",
+        "values": [
+          "red"
+        ],
+        "name": "Καινούργια πρώτα",
+        "direction": "desc",
+        "selected": false
+      },
+      {
+        "order": 6,
+        "value": "rea",
+        "values": [
+          "rea"
+        ],
+        "name": "Παλιά πρώτα",
+        "direction": "asc",
+        "selected": false
+      },
+      {
+        "order": 7,
+        "value": "ma",
+        "values": [
+          "ma"
+        ],
+        "name": "Μάρκα / μοντέλο",
+        "direction": "asc",
+        "selected": false
+      },
+      {
+        "order": 8,
+        "value": "mid",
+        "values": [
+          "mid"
+        ],
+        "name": "Χιλιόμετρα πολλά",
+        "direction": "desc",
+        "selected": false
+      },
+      {
+        "order": 9,
+        "value": "mia",
+        "values": [
+          "mia"
+        ],
+        "name": "Χιλιόμετρα λίγα",
+        "direction": "asc",
+        "selected": false
+      },
+      {
+        "order": 10.1,
+        "value": "pod",
+        "values": [
+          "pod"
+        ],
+        "name": "Ίπποι πολλοί",
+        "direction": "desc",
+        "selected": false
+      },
+      {
+        "order": 10.2,
+        "value": "poa",
+        "values": [
+          "poa"
+        ],
+        "name": "Ίπποι λίγοι",
+        "direction": "asc",
+        "selected": false
+      }
+    ],
+    "facets": [
+      {
+        "name": "mein",
+        "type": "SmartFreeTextSearchHandler",
+        "searchables": null,
+        "human_name": "Ελεύθερο κείμενο",
+        "urlarg_names": [
+          "q"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "selected": {
+            "search_args": {}
+          },
+          "value": null
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "placeholder": "Τι ψάχνεις;",
+        "default_category": 15002,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "postcode",
+        "type": "PostcodeDistanceSearchHandler",
+        "searchables": [
+          {
+            "n": "500μ",
+            "v": 500,
+            "c": -1
+          },
+          {
+            "n": "1χλμ",
+            "v": 1000,
+            "c": -1
+          },
+          {
+            "n": "2χλμ",
+            "v": 2000,
+            "c": -1
+          },
+          {
+            "n": "5χλμ",
+            "v": 5000,
+            "c": -1
+          },
+          {
+            "n": "10χλμ",
+            "v": 10000,
+            "c": -1
+          },
+          {
+            "n": "25χλμ",
+            "v": 25000,
+            "c": -1
+          },
+          {
+            "n": "50χλμ",
+            "v": 50000,
+            "c": -1,
+            "s": true
+          },
+          {
+            "n": "100χλμ",
+            "v": 100000,
+            "c": -1
+          },
+          {
+            "n": "250χλμ",
+            "v": 250000,
+            "c": -1
+          },
+          {
+            "n": "400χλμ",
+            "v": 400000,
+            "c": -1
+          },
+          {
+            "n": "500χλμ",
+            "v": 500000,
+            "c": -1
+          },
+          {
+            "n": "600χλμ",
+            "v": 600000,
+            "c": -1
+          },
+          {
+            "n": "800χλμ",
+            "v": 800000,
+            "c": -1
+          }
+        ],
+        "human_name": "Απόσταση από Τ.Κ.",
+        "urlarg_names": [
+          "distance",
+          "postcode"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "postcode": null,
+            "country_code": null,
+            "distance": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "with_price",
+        "type": "WithPriceSearchHandler",
+        "searchables": [
+          {
+            "n": "Ναι",
+            "v": "1",
+            "c": 0
+          },
+          {
+            "n": "Όχι",
+            "v": "0",
+            "c": 0
+          }
+        ],
+        "human_name": "Μόνο με τιμή",
+        "urlarg_names": [
+          "withprice"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "value": false,
+          "true_count": 0,
+          "false_count": 0,
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "bounds": {
+          "min": "1%",
+          "max": 50000000
+        },
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "condition",
+        "type": "ConditionSearchHandler",
+        "searchables": [
+          {
+            "n": "Μεταχειρισμένο",
+            "v": "used",
+            "c": 39689
+          },
+          {
+            "n": "Καινούργιο",
+            "v": "new",
+            "c": 21789
+          }
+        ],
+        "human_name": "Κατάσταση",
+        "urlarg_names": [
+          "condition"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "offer_type",
+        "type": "OfferTypeSearchHandler",
+        "searchables": [
+          {
+            "n": "Πωλείται",
+            "v": "sale",
+            "c": 60207
+          },
+          {
+            "n": "Ζητείται",
+            "v": "wanted",
+            "c": 1257
+          },
+          {
+            "n": "Ενοικιάσεις",
+            "v": "rent",
+            "c": 14,
+            "seo_url": "/rentals/mixanes/?category=42000"
+          }
+        ],
+        "human_name": "Τύπος αγγελίας",
+        "urlarg_names": [
+          "offer_type"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "makemodel",
+        "type": "MakeModelSearchHandler",
+        "searchables": [
+          {
+            "n": "A.T.U",
+            "v": 37300,
+            "c": 6
+          },
+          {
+            "n": "AB",
+            "v": 13179,
+            "c": 7
+          },
+          {
+            "n": "Access",
+            "v": 13182,
+            "c": 8
+          },
+          {
+            "n": "Acxa",
+            "v": 32430,
+            "c": 1
+          },
+          {
+            "n": "Adiva",
+            "v": 13180,
+            "c": 1
+          },
+          {
+            "n": "Adler",
+            "v": 13165,
+            "c": 1
+          },
+          {
+            "n": "Adly",
+            "v": 13181,
+            "c": 3
+          },
+          {
+            "n": "Aeon",
+            "v": 12571,
+            "c": 32
+          },
+          {
+            "n": "AGM motors",
+            "v": 13900,
+            "c": 3
+          },
+          {
+            "n": "Aie",
+            "v": 32438,
+            "c": 6
+          },
+          {
+            "n": "AJP",
+            "v": 13874,
+            "c": 2
+          },
+          {
+            "n": "AJS",
+            "v": 37103,
+            "c": 1
+          },
+          {
+            "n": "Alfa Scooters",
+            "v": 37180,
+            "c": 1
+          },
+          {
+            "n": "Alisze",
+            "v": 37257,
+            "c": 1
+          },
+          {
+            "n": "AMS",
+            "v": 13183,
+            "c": 0
+          },
+          {
+            "n": "APG Moto",
+            "v": 37275,
+            "c": 3
+          },
+          {
+            "n": "Apokotos",
+            "v": 13512,
+            "c": 2
+          },
+          {
+            "n": "Aprilia",
+            "v": 12568,
+            "c": 1206,
+            "is_top": true
+          },
+          {
+            "n": "Arctic Cat",
+            "v": 12619,
+            "c": 8
+          },
+          {
+            "n": "Ardie",
+            "v": 37240,
+            "c": 1
+          },
+          {
+            "n": "Ariel",
+            "v": 32260,
+            "c": 1
+          },
+          {
+            "n": "Ariic",
+            "v": 40804,
+            "c": 13
+          },
+          {
+            "n": "Aspes",
+            "v": 13223,
+            "c": 1
+          },
+          {
+            "n": "Asus",
+            "v": 32014,
+            "c": 349
+          },
+          {
+            "n": "Atala",
+            "v": 13472,
+            "c": 1
+          },
+          {
+            "n": "ATK",
+            "v": 37186,
+            "c": 1
+          },
+          {
+            "n": "Bajaj",
+            "v": 13992,
+            "c": 45
+          },
+          {
+            "n": "Baotian",
+            "v": 13231,
+            "c": 13
+          },
+          {
+            "n": "Bashan",
+            "v": 32389,
+            "c": 17
+          },
+          {
+            "n": "Beeline",
+            "v": 13902,
+            "c": 1
+          },
+          {
+            "n": "Benda",
+            "v": 37243,
+            "c": 101
+          },
+          {
+            "n": "Benda Scooter",
+            "v": 41653,
+            "c": 1
+          },
+          {
+            "n": "Benelli",
+            "v": 32445,
+            "c": 646
+          },
+          {
+            "n": "Beta",
+            "v": 32484,
+            "c": 143
+          },
+          {
+            "n": "BFG",
+            "v": 37266,
+            "c": 1
+          },
+          {
+            "n": "Bimota",
+            "v": 12561,
+            "c": 7
+          },
+          {
+            "n": "Blata",
+            "v": 37119,
+            "c": 5
+          },
+          {
+            "n": "Bmw",
+            "v": 13687,
+            "c": 2600,
+            "is_top": true
+          },
+          {
+            "n": "Boatian",
+            "v": 13224,
+            "c": 2
+          },
+          {
+            "n": "Brixton",
+            "v": 14058,
+            "c": 254
+          },
+          {
+            "n": "Bsa",
+            "v": 13199,
+            "c": 56
+          },
+          {
+            "n": "Buell",
+            "v": 32480,
+            "c": 8
+          },
+          {
+            "n": "Buggy Motors",
+            "v": 13939,
+            "c": 33
+          },
+          {
+            "n": "Bultaco",
+            "v": 13309,
+            "c": 0
+          },
+          {
+            "n": "Burelli",
+            "v": 37171,
+            "c": 1
+          },
+          {
+            "n": "Buyang",
+            "v": 32094,
+            "c": 2
+          },
+          {
+            "n": "Cagiva",
+            "v": 32479,
+            "c": 19
+          },
+          {
+            "n": "Cake",
+            "v": 37096,
+            "c": 1
+          },
+          {
+            "n": "CAN-AM",
+            "v": 13185,
+            "c": 73
+          },
+          {
+            "n": "Ccm",
+            "v": 32422,
+            "c": 3
+          },
+          {
+            "n": "CFmoto",
+            "v": 13681,
+            "c": 1903,
+            "is_top": true
+          },
+          {
+            "n": "Chang Jiang",
+            "v": 13225,
+            "c": 2
+          },
+          {
+            "n": "Cheetah",
+            "v": 14067,
+            "c": 13
+          },
+          {
+            "n": "Chongqing",
+            "v": 41932,
+            "c": 0
+          },
+          {
+            "n": "City Coco",
+            "v": 21673,
+            "c": 24
+          },
+          {
+            "n": "Coopop",
+            "v": 39932,
+            "c": 2
+          },
+          {
+            "n": "CPI",
+            "v": 32476,
+            "c": 11
+          },
+          {
+            "n": "Cyclone",
+            "v": 42050,
+            "c": 94
+          },
+          {
+            "n": "CZ",
+            "v": 37151,
+            "c": 2
+          },
+          {
+            "n": "Daelim",
+            "v": 32474,
+            "c": 42
+          },
+          {
+            "n": "Dayang",
+            "v": 32417,
+            "c": 56
+          },
+          {
+            "n": "Daytona",
+            "v": 12530,
+            "c": 1994,
+            "is_top": true
+          },
+          {
+            "n": "Derbi",
+            "v": 32472,
+            "c": 33
+          },
+          {
+            "n": "Dias",
+            "v": 32402,
+            "c": 0
+          },
+          {
+            "n": "Diletta",
+            "v": 35486,
+            "c": 151
+          },
+          {
+            "n": "Dinli",
+            "v": 32470,
+            "c": 5
+          },
+          {
+            "n": "Dirt Motos",
+            "v": 13699,
+            "c": 12
+          },
+          {
+            "n": "Dkw",
+            "v": 32468,
+            "c": 17
+          },
+          {
+            "n": "Doohan",
+            "v": 37265,
+            "c": 2
+          },
+          {
+            "n": "Ducati",
+            "v": 32494,
+            "c": 616
+          },
+          {
+            "n": "E-ATV",
+            "v": 13186,
+            "c": 1
+          },
+          {
+            "n": "E-fun",
+            "v": 35192,
+            "c": 110
+          },
+          {
+            "n": "E-max",
+            "v": 13906,
+            "c": 2
+          },
+          {
+            "n": "E-Rider",
+            "v": 37239,
+            "c": 100
+          },
+          {
+            "n": "Eagle",
+            "v": 32491,
+            "c": 1
+          },
+          {
+            "n": "Eborn",
+            "v": 40800,
+            "c": 12
+          },
+          {
+            "n": "Ebroh",
+            "v": 40245,
+            "c": 1
+          },
+          {
+            "n": "Econelo",
+            "v": 37195,
+            "c": 0
+          },
+          {
+            "n": "Ecooter",
+            "v": 35458,
+            "c": 24
+          },
+          {
+            "n": "EcoShift",
+            "v": 42267,
+            "c": 2
+          },
+          {
+            "n": "Electrack",
+            "v": 37147,
+            "c": 5
+          },
+          {
+            "n": "Electric Motion",
+            "v": 37242,
+            "c": 3
+          },
+          {
+            "n": "EM",
+            "v": 41206,
+            "c": 2
+          },
+          {
+            "n": "Emb",
+            "v": 13168,
+            "c": 1
+          },
+          {
+            "n": "Emco",
+            "v": 13907,
+            "c": 1
+          },
+          {
+            "n": "Emoov",
+            "v": 35756,
+            "c": 11
+          },
+          {
+            "n": "Emw",
+            "v": 13575,
+            "c": 23
+          },
+          {
+            "n": "Enfield",
+            "v": 13226,
+            "c": 5
+          },
+          {
+            "n": "Euromotors",
+            "v": 13313,
+            "c": 21
+          },
+          {
+            "n": "Evomoto",
+            "v": 13308,
+            "c": 44
+          },
+          {
+            "n": "Fantic",
+            "v": 35022,
+            "c": 47
+          },
+          {
+            "n": "FB Mondial",
+            "v": 20703,
+            "c": 26
+          },
+          {
+            "n": "Fever",
+            "v": 32429,
+            "c": 1
+          },
+          {
+            "n": "FN",
+            "v": 37178,
+            "c": 1
+          },
+          {
+            "n": "Fuxin",
+            "v": 13476,
+            "c": 2
+          },
+          {
+            "n": "Fym",
+            "v": 13306,
+            "c": 25
+          },
+          {
+            "n": "Gamax",
+            "v": 13279,
+            "c": 2
+          },
+          {
+            "n": "Garelli",
+            "v": 13271,
+            "c": 19
+          },
+          {
+            "n": "Gas-Gas",
+            "v": 12631,
+            "c": 61
+          },
+          {
+            "n": "Gemini",
+            "v": 12726,
+            "c": 112
+          },
+          {
+            "n": "Generic",
+            "v": 12779,
+            "c": 2
+          },
+          {
+            "n": "Gilera",
+            "v": 32464,
+            "c": 353
+          },
+          {
+            "n": "Goes",
+            "v": 13910,
+            "c": 11
+          },
+          {
+            "n": "Golden Lion",
+            "v": 35229,
+            "c": 20
+          },
+          {
+            "n": "Gowow",
+            "v": 40803,
+            "c": 2
+          },
+          {
+            "n": "Gpx",
+            "v": 35612,
+            "c": 28
+          },
+          {
+            "n": "Graecus",
+            "v": 21681,
+            "c": 10
+          },
+          {
+            "n": "GT Union",
+            "v": 40802,
+            "c": 2
+          },
+          {
+            "n": "Haojin",
+            "v": 13187,
+            "c": 15
+          },
+          {
+            "n": "Harley Davidson",
+            "v": 13222,
+            "c": 538
+          },
+          {
+            "n": "Hartford",
+            "v": 32433,
+            "c": 2
+          },
+          {
+            "n": "Heinkel",
+            "v": 13857,
+            "c": 1
+          },
+          {
+            "n": "Hercules",
+            "v": 13672,
+            "c": 5
+          },
+          {
+            "n": "Herkules",
+            "v": 13911,
+            "c": 1
+          },
+          {
+            "n": "Hisun",
+            "v": 37183,
+            "c": 6
+          },
+          {
+            "n": "Honda",
+            "v": 32493,
+            "c": 10242,
+            "is_top": true
+          },
+          {
+            "n": "Horex",
+            "v": 13169,
+            "c": 10
+          },
+          {
+            "n": "Horwin",
+            "v": 35191,
+            "c": 36
+          },
+          {
+            "n": "Hsun",
+            "v": 32421,
+            "c": 0
+          },
+          {
+            "n": "Huoniao",
+            "v": 37128,
+            "c": 1
+          },
+          {
+            "n": "Husaberg",
+            "v": 12518,
+            "c": 29
+          },
+          {
+            "n": "Husqvarna",
+            "v": 13496,
+            "c": 357
+          },
+          {
+            "n": "Hyosung",
+            "v": 12517,
+            "c": 32
+          },
+          {
+            "n": "IMR",
+            "v": 32409,
+            "c": 19
+          },
+          {
+            "n": "Indian",
+            "v": 32097,
+            "c": 32
+          },
+          {
+            "n": "Italjet",
+            "v": 12516,
+            "c": 57
+          },
+          {
+            "n": "Jawa",
+            "v": 13173,
+            "c": 20
+          },
+          {
+            "n": "JetMoto",
+            "v": 13477,
+            "c": 1
+          },
+          {
+            "n": "Jhl Ofr",
+            "v": 42425,
+            "c": 4
+          },
+          {
+            "n": "Jialing",
+            "v": 32370,
+            "c": 9
+          },
+          {
+            "n": "Jiangmen Huari",
+            "v": 35154,
+            "c": 1
+          },
+          {
+            "n": "Jianshe",
+            "v": 13153,
+            "c": 22
+          },
+          {
+            "n": "Jincheng",
+            "v": 13191,
+            "c": 33
+          },
+          {
+            "n": "Jinlun",
+            "v": 13227,
+            "c": 1
+          },
+          {
+            "n": "Jonway",
+            "v": 32431,
+            "c": 7
+          },
+          {
+            "n": "Joyner",
+            "v": 32400,
+            "c": 11
+          },
+          {
+            "n": "Kaisar",
+            "v": 12504,
+            "c": 4
+          },
+          {
+            "n": "Kamax",
+            "v": 39933,
+            "c": 1
+          },
+          {
+            "n": "Kawasaki",
+            "v": 12620,
+            "c": 2245,
+            "is_top": true
+          },
+          {
+            "n": "Kayo",
+            "v": 37169,
+            "c": 95
+          },
+          {
+            "n": "Keeway",
+            "v": 12629,
+            "c": 424
+          },
+          {
+            "n": "Kingway",
+            "v": 13413,
+            "c": 1
+          },
+          {
+            "n": "Kinroad",
+            "v": 13193,
+            "c": 2
+          },
+          {
+            "n": "KL",
+            "v": 32412,
+            "c": 1
+          },
+          {
+            "n": "Kove",
+            "v": 40479,
+            "c": 243
+          },
+          {
+            "n": "Kreidler",
+            "v": 12515,
+            "c": 75
+          },
+          {
+            "n": "KSR",
+            "v": 13913,
+            "c": 3
+          },
+          {
+            "n": "KTM",
+            "v": 12733,
+            "c": 1682,
+            "is_top": true
+          },
+          {
+            "n": "Kuberg",
+            "v": 13954,
+            "c": 0
+          },
+          {
+            "n": "Kumpan",
+            "v": 13914,
+            "c": 0
+          },
+          {
+            "n": "Kxd",
+            "v": 13445,
+            "c": 14
+          },
+          {
+            "n": "Kymco",
+            "v": 12514,
+            "c": 2449,
+            "is_top": true
+          },
+          {
+            "n": "Lambretta",
+            "v": 13194,
+            "c": 27
+          },
+          {
+            "n": "Laverda",
+            "v": 12604,
+            "c": 0
+          },
+          {
+            "n": "Letbe",
+            "v": 40984,
+            "c": 257
+          },
+          {
+            "n": "Lifan",
+            "v": 13277,
+            "c": 98
+          },
+          {
+            "n": "Lingben",
+            "v": 13195,
+            "c": 1
+          },
+          {
+            "n": "Linhai",
+            "v": 32394,
+            "c": 41
+          },
+          {
+            "n": "Lintex",
+            "v": 13437,
+            "c": 8
+          },
+          {
+            "n": "LML",
+            "v": 13196,
+            "c": 15
+          },
+          {
+            "n": "Loncin",
+            "v": 32426,
+            "c": 22
+          },
+          {
+            "n": "Longjia",
+            "v": 37256,
+            "c": 1
+          },
+          {
+            "n": "Lvneng",
+            "v": 35259,
+            "c": 43
+          },
+          {
+            "n": "Lynx",
+            "v": 13200,
+            "c": 14
+          },
+          {
+            "n": "Maico",
+            "v": 12513,
+            "c": 5
+          },
+          {
+            "n": "Malaguti",
+            "v": 12512,
+            "c": 258
+          },
+          {
+            "n": "Masai",
+            "v": 13201,
+            "c": 1
+          },
+          {
+            "n": "Mash",
+            "v": 13916,
+            "c": 1
+          },
+          {
+            "n": "Matchless",
+            "v": 37110,
+            "c": 1
+          },
+          {
+            "n": "MBK",
+            "v": 12616,
+            "c": 4
+          },
+          {
+            "n": "MBP",
+            "v": 40673,
+            "c": 16
+          },
+          {
+            "n": "Minimoto",
+            "v": 37238,
+            "c": 6
+          },
+          {
+            "n": "Modenas",
+            "v": 12526,
+            "c": 198
+          },
+          {
+            "n": "Mondial",
+            "v": 37148,
+            "c": 1
+          },
+          {
+            "n": "Monnier-Honda",
+            "v": 13204,
+            "c": 0
+          },
+          {
+            "n": "Montesa",
+            "v": 12520,
+            "c": 5
+          },
+          {
+            "n": "Morbidelli",
+            "v": 40885,
+            "c": 318
+          },
+          {
+            "n": "Motivas",
+            "v": 32418,
+            "c": 5
+          },
+          {
+            "n": "Moto Guzzi",
+            "v": 12511,
+            "c": 229
+          },
+          {
+            "n": "Moto Morini",
+            "v": 13919,
+            "c": 177
+          },
+          {
+            "n": "Motobecane",
+            "v": 13679,
+            "c": 3
+          },
+          {
+            "n": "Motolux",
+            "v": 35005,
+            "c": 1
+          },
+          {
+            "n": "Motom",
+            "v": 13205,
+            "c": 1
+          },
+          {
+            "n": "Motron",
+            "v": 35335,
+            "c": 38
+          },
+          {
+            "n": "Mtg",
+            "v": 13688,
+            "c": 2
+          },
+          {
+            "n": "MTR",
+            "v": 37105,
+            "c": 1
+          },
+          {
+            "n": "Mv Agusta",
+            "v": 12510,
+            "c": 48
+          },
+          {
+            "n": "MZ",
+            "v": 12509,
+            "c": 15
+          },
+          {
+            "n": "NCX",
+            "v": 42048,
+            "c": 12
+          },
+          {
+            "n": "New Force Motor",
+            "v": 32490,
+            "c": 1
+          },
+          {
+            "n": "Next Electric",
+            "v": 40805,
+            "c": 4
+          },
+          {
+            "n": "Ninebot",
+            "v": 37218,
+            "c": 1
+          },
+          {
+            "n": "Nipponia",
+            "v": 32439,
+            "c": 5
+          },
+          {
+            "n": "Nitro Motors",
+            "v": 14014,
+            "c": 8
+          },
+          {
+            "n": "Niu",
+            "v": 20813,
+            "c": 19
+          },
+          {
+            "n": "Nomik",
+            "v": 14107,
+            "c": 53
+          },
+          {
+            "n": "Norton",
+            "v": 13170,
+            "c": 10
+          },
+          {
+            "n": "Nova",
+            "v": 32424,
+            "c": 1
+          },
+          {
+            "n": "Nsu",
+            "v": 12609,
+            "c": 16
+          },
+          {
+            "n": "Odes",
+            "v": 42254,
+            "c": 1
+          },
+          {
+            "n": "Odess",
+            "v": 32351,
+            "c": 5
+          },
+          {
+            "n": "Opel",
+            "v": 13334,
+            "c": 1
+          },
+          {
+            "n": "Orcal",
+            "v": 14024,
+            "c": 4
+          },
+          {
+            "n": "PanikMotor",
+            "v": 41375,
+            "c": 0
+          },
+          {
+            "n": "Panther",
+            "v": 13772,
+            "c": 1
+          },
+          {
+            "n": "Peugeot",
+            "v": 13198,
+            "c": 518
+          },
+          {
+            "n": "Pgo",
+            "v": 12508,
+            "c": 30
+          },
+          {
+            "n": "Phelon & Moore",
+            "v": 42070,
+            "c": 36
+          },
+          {
+            "n": "Piaggio",
+            "v": 13881,
+            "c": 4701,
+            "is_top": true
+          },
+          {
+            "n": "PIT Racing",
+            "v": 37202,
+            "c": 1
+          },
+          {
+            "n": "Polaris",
+            "v": 32106,
+            "c": 55
+          },
+          {
+            "n": "Polini",
+            "v": 13207,
+            "c": 3
+          },
+          {
+            "n": "Powerland",
+            "v": 40801,
+            "c": 1
+          },
+          {
+            "n": "Puch",
+            "v": 13670,
+            "c": 13
+          },
+          {
+            "n": "Qingqi",
+            "v": 13310,
+            "c": 2
+          },
+          {
+            "n": "QJ Motor",
+            "v": 37250,
+            "c": 1157,
+            "is_top": true
+          },
+          {
+            "n": "Quadro",
+            "v": 32410,
+            "c": 12
+          },
+          {
+            "n": "Rabeneick",
+            "v": 37232,
+            "c": 2
+          },
+          {
+            "n": "Ray",
+            "v": 35514,
+            "c": 2
+          },
+          {
+            "n": "RDB",
+            "v": 41981,
+            "c": 6
+          },
+          {
+            "n": "Regal-Raptor",
+            "v": 13209,
+            "c": 3
+          },
+          {
+            "n": "Rieju",
+            "v": 13156,
+            "c": 39
+          },
+          {
+            "n": "RKS",
+            "v": 35111,
+            "c": 22
+          },
+          {
+            "n": "Romet",
+            "v": 32293,
+            "c": 2
+          },
+          {
+            "n": "Royal Alloy",
+            "v": 21699,
+            "c": 26
+          },
+          {
+            "n": "Royal Enfield",
+            "v": 13161,
+            "c": 641
+          },
+          {
+            "n": "Sachs",
+            "v": 12506,
+            "c": 67
+          },
+          {
+            "n": "Scarabeo",
+            "v": 37222,
+            "c": 8
+          },
+          {
+            "n": "Seat",
+            "v": 12786,
+            "c": 9
+          },
+          {
+            "n": "Seckam",
+            "v": 13545,
+            "c": 1
+          },
+          {
+            "n": "Segway",
+            "v": 14124,
+            "c": 49
+          },
+          {
+            "n": "Semog",
+            "v": 20814,
+            "c": 3
+          },
+          {
+            "n": "Shan Yang",
+            "v": 13458,
+            "c": 2
+          },
+          {
+            "n": "Sherco",
+            "v": 13212,
+            "c": 33
+          },
+          {
+            "n": "Shineray",
+            "v": 32393,
+            "c": 9
+          },
+          {
+            "n": "Siamoto",
+            "v": 12521,
+            "c": 3
+          },
+          {
+            "n": "Silence",
+            "v": 35208,
+            "c": 5
+          },
+          {
+            "n": "Simonini",
+            "v": 42051,
+            "c": 68
+          },
+          {
+            "n": "Simson",
+            "v": 12505,
+            "c": 6
+          },
+          {
+            "n": "Skyjet",
+            "v": 32378,
+            "c": 0
+          },
+          {
+            "n": "Skyteam",
+            "v": 13283,
+            "c": 56
+          },
+          {
+            "n": "SMC",
+            "v": 12585,
+            "c": 13
+          },
+          {
+            "n": "Sokudo",
+            "v": 32391,
+            "c": 4
+          },
+          {
+            "n": "Solex",
+            "v": 32146,
+            "c": 16
+          },
+          {
+            "n": "Solid",
+            "v": 13861,
+            "c": 1
+          },
+          {
+            "n": "Solo",
+            "v": 37225,
+            "c": 1
+          },
+          {
+            "n": "Sonik",
+            "v": 13493,
+            "c": 3
+          },
+          {
+            "n": "Sparta",
+            "v": 13784,
+            "c": 1
+          },
+          {
+            "n": "Standard",
+            "v": 13215,
+            "c": 1
+          },
+          {
+            "n": "Stark Future",
+            "v": 41904,
+            "c": 1
+          },
+          {
+            "n": "Stark VARG",
+            "v": 40905,
+            "c": 10
+          },
+          {
+            "n": "Sunra",
+            "v": 35500,
+            "c": 38
+          },
+          {
+            "n": "Super Moto",
+            "v": 12586,
+            "c": 3
+          },
+          {
+            "n": "Super Soco",
+            "v": 20821,
+            "c": 27
+          },
+          {
+            "n": "Sur-Ron",
+            "v": 37141,
+            "c": 9
+          },
+          {
+            "n": "Suzuki",
+            "v": 12858,
+            "c": 2950,
+            "is_top": true
+          },
+          {
+            "n": "Swm",
+            "v": 13875,
+            "c": 30
+          },
+          {
+            "n": "Sym",
+            "v": 12527,
+            "c": 4386,
+            "is_top": true
+          },
+          {
+            "n": "Tailg",
+            "v": 42168,
+            "c": 40
+          },
+          {
+            "n": "Talaria",
+            "v": 37143,
+            "c": 1
+          },
+          {
+            "n": "Tauris",
+            "v": 13924,
+            "c": 1
+          },
+          {
+            "n": "TCB",
+            "v": 32395,
+            "c": 48
+          },
+          {
+            "n": "Telstar",
+            "v": 35319,
+            "c": 1
+          },
+          {
+            "n": "Tgb",
+            "v": 32396,
+            "c": 20
+          },
+          {
+            "n": "Thrust",
+            "v": 35415,
+            "c": 434
+          },
+          {
+            "n": "Thunderbike",
+            "v": 13925,
+            "c": 4
+          },
+          {
+            "n": "Tiger",
+            "v": 13415,
+            "c": 1
+          },
+          {
+            "n": "Tinbot",
+            "v": 35563,
+            "c": 2
+          },
+          {
+            "n": "Tisto",
+            "v": 39931,
+            "c": 3
+          },
+          {
+            "n": "TM",
+            "v": 12587,
+            "c": 29
+          },
+          {
+            "n": "Torrot",
+            "v": 37223,
+            "c": 0
+          },
+          {
+            "n": "Toth-Twa",
+            "v": 37221,
+            "c": 1
+          },
+          {
+            "n": "Triumph",
+            "v": 12617,
+            "c": 607
+          },
+          {
+            "n": "Tromox",
+            "v": 37145,
+            "c": 3
+          },
+          {
+            "n": "TRS",
+            "v": 35094,
+            "c": 2
+          },
+          {
+            "n": "UM",
+            "v": 32344,
+            "c": 203
+          },
+          {
+            "n": "Unilli",
+            "v": 13218,
+            "c": 1
+          },
+          {
+            "n": "Ural",
+            "v": 32397,
+            "c": 4
+          },
+          {
+            "n": "Varaneo",
+            "v": 40246,
+            "c": 1
+          },
+          {
+            "n": "Vectrix",
+            "v": 32360,
+            "c": 0
+          },
+          {
+            "n": "Vee Road",
+            "v": 13297,
+            "c": 3
+          },
+          {
+            "n": "Velocifero",
+            "v": 40444,
+            "c": 47
+          },
+          {
+            "n": "Velosolex",
+            "v": 13643,
+            "c": 0
+          },
+          {
+            "n": "Vertigo",
+            "v": 35133,
+            "c": 2
+          },
+          {
+            "n": "Vespa",
+            "v": 32499,
+            "c": 789,
+            "is_top": true
+          },
+          {
+            "n": "Vespino",
+            "v": 37253,
+            "c": 6
+          },
+          {
+            "n": "Victoria",
+            "v": 13175,
+            "c": 2
+          },
+          {
+            "n": "Victory",
+            "v": 13167,
+            "c": 5
+          },
+          {
+            "n": "Villa",
+            "v": 37251,
+            "c": 0
+          },
+          {
+            "n": "Viva Eco",
+            "v": 14101,
+            "c": 2
+          },
+          {
+            "n": "Vmoto",
+            "v": 32197,
+            "c": 12
+          },
+          {
+            "n": "Voge",
+            "v": 35097,
+            "c": 1469,
+            "is_top": true
+          },
+          {
+            "n": "Volt Moto",
+            "v": 35007,
+            "c": 21
+          },
+          {
+            "n": "Volta",
+            "v": 21657,
+            "c": 20
+          },
+          {
+            "n": "Voltic",
+            "v": 42340,
+            "c": 1
+          },
+          {
+            "n": "Vor",
+            "v": 32398,
+            "c": 2
+          },
+          {
+            "n": "VOR Vertemati",
+            "v": 37212,
+            "c": 1
+          },
+          {
+            "n": "VR",
+            "v": 37198,
+            "c": 1
+          },
+          {
+            "n": "Wakan",
+            "v": 13220,
+            "c": 1
+          },
+          {
+            "n": "Wangye",
+            "v": 13410,
+            "c": 2
+          },
+          {
+            "n": "WheelnWater",
+            "v": 40230,
+            "c": 10
+          },
+          {
+            "n": "Wonjan",
+            "v": 35189,
+            "c": 2
+          },
+          {
+            "n": "Wuxi",
+            "v": 40760,
+            "c": 1
+          },
+          {
+            "n": "Xgjao",
+            "v": 13492,
+            "c": 4
+          },
+          {
+            "n": "Xingyue",
+            "v": 14025,
+            "c": 5
+          },
+          {
+            "n": "Xinling",
+            "v": 32095,
+            "c": 2
+          },
+          {
+            "n": "Yadea",
+            "v": 20819,
+            "c": 206
+          },
+          {
+            "n": "Yago",
+            "v": 41193,
+            "c": 1
+          },
+          {
+            "n": "Yamaha",
+            "v": 13329,
+            "c": 8457,
+            "is_top": true
+          },
+          {
+            "n": "YCF",
+            "v": 35300,
+            "c": 23
+          },
+          {
+            "n": "Yinxiang",
+            "v": 35239,
+            "c": 9
+          },
+          {
+            "n": "Ymc",
+            "v": 32387,
+            "c": 18
+          },
+          {
+            "n": "Yuki",
+            "v": 21700,
+            "c": 1
+          },
+          {
+            "n": "Zeeho",
+            "v": 42284,
+            "c": 19
+          },
+          {
+            "n": "Zero",
+            "v": 13926,
+            "c": 21
+          },
+          {
+            "n": "Zhongneng",
+            "v": 37111,
+            "c": 2
+          },
+          {
+            "n": "ZhongYu",
+            "v": 12588,
+            "c": 1
+          },
+          {
+            "n": "Zipp",
+            "v": 37163,
+            "c": 2
+          },
+          {
+            "n": "Znen",
+            "v": 32434,
+            "c": 2
+          },
+          {
+            "n": "Zongshen",
+            "v": 32392,
+            "c": 24
+          },
+          {
+            "n": "Zontes",
+            "v": 37303,
+            "c": 816
+          },
+          {
+            "n": "ZTR",
+            "v": 41065,
+            "c": 2
+          },
+          {
+            "n": "Zundapp",
+            "v": 13229,
+            "c": 71
+          },
+          {
+            "n": "Χ-Μotors",
+            "v": 32210,
+            "c": 5
+          },
+          {
+            "n": "Αλλο",
+            "v": 32002,
+            "c": 389
+          }
+        ],
+        "human_name": "Μάρκα - μοντέλο",
+        "urlarg_names": [
+          "make",
+          "model"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "makes": [],
+            "models": [],
+            "variant": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "multicheck": false,
+        "top_makes": false,
+        "variant": {
+          "name": "makemodel",
+          "type": "VariantSearchHandler",
+          "searchables": null,
+          "human_name": "Μάρκα - μοντέλο",
+          "urlarg_names": [
+            "variant"
+          ],
+          "visible": true,
+          "facets": {
+            "suffix": null,
+            "prefix": null
+          },
+          "tags": [],
+          "category": {
+            "id": 15000
+          },
+          "facetable": true,
+          "values": {
+            "human_params": [],
+            "selected": {
+              "search_args": {}
+            },
+            "value": null
+          },
+          "is_selected": false,
+          "show_handler_name": true,
+          "is_important": false,
+          "placeholder": "Τύπος / έκδοση Π.χ. GTI",
+          "default_category": 15002
+        },
+        "has_models": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "price",
+        "type": "PriceSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "0 €",
+              "v": "0"
+            },
+            {
+              "n": "50 €",
+              "v": "50"
+            },
+            {
+              "n": "100 €",
+              "v": "100"
+            },
+            {
+              "n": "200 €",
+              "v": "200"
+            },
+            {
+              "n": "300 €",
+              "v": "300"
+            },
+            {
+              "n": "400 €",
+              "v": "400"
+            },
+            {
+              "n": "500 €",
+              "v": "500"
+            },
+            {
+              "n": "600 €",
+              "v": "600"
+            },
+            {
+              "n": "700 €",
+              "v": "700"
+            },
+            {
+              "n": "800 €",
+              "v": "800"
+            },
+            {
+              "n": "900 €",
+              "v": "900"
+            },
+            {
+              "n": "1.000 €",
+              "v": "1000"
+            },
+            {
+              "n": "1.500 €",
+              "v": "1500"
+            },
+            {
+              "n": "2.000 €",
+              "v": "2000"
+            },
+            {
+              "n": "2.500 €",
+              "v": "2500"
+            },
+            {
+              "n": "3.000 €",
+              "v": "3000"
+            },
+            {
+              "n": "3.500 €",
+              "v": "3500"
+            },
+            {
+              "n": "4.000 €",
+              "v": "4000"
+            },
+            {
+              "n": "4.500 €",
+              "v": "4500"
+            },
+            {
+              "n": "5.000 €",
+              "v": "5000"
+            },
+            {
+              "n": "6.000 €",
+              "v": "6000"
+            },
+            {
+              "n": "7.000 €",
+              "v": "7000"
+            },
+            {
+              "n": "8.000 €",
+              "v": "8000"
+            },
+            {
+              "n": "9.000 €",
+              "v": "9000"
+            },
+            {
+              "n": "10.000 €",
+              "v": "10000"
+            },
+            {
+              "n": "11.000 €",
+              "v": "11000"
+            },
+            {
+              "n": "12.000 €",
+              "v": "12000"
+            },
+            {
+              "n": "13.000 €",
+              "v": "13000"
+            },
+            {
+              "n": "14.000 €",
+              "v": "14000"
+            },
+            {
+              "n": "15.000 €",
+              "v": "15000"
+            },
+            {
+              "n": "17.500 €",
+              "v": "17500"
+            },
+            {
+              "n": "20.000 €",
+              "v": "20000"
+            },
+            {
+              "n": "22.500 €",
+              "v": "22500"
+            },
+            {
+              "n": "25.000 €",
+              "v": "25000"
+            },
+            {
+              "n": "27.500 €",
+              "v": "27500"
+            },
+            {
+              "n": "30.000 €",
+              "v": "30000"
+            },
+            {
+              "n": "35.000 €",
+              "v": "35000"
+            },
+            {
+              "n": "40.000 €",
+              "v": "40000"
+            },
+            {
+              "n": "45.000 €",
+              "v": "45000"
+            },
+            {
+              "n": "50.000 €",
+              "v": "50000"
+            },
+            {
+              "n": "55.000 €",
+              "v": "55000"
+            },
+            {
+              "n": "60.000 €",
+              "v": "60000"
+            },
+            {
+              "n": "70.000 €",
+              "v": "70000"
+            },
+            {
+              "n": "80.000 €",
+              "v": "80000"
+            },
+            {
+              "n": "90.000 €",
+              "v": "90000"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Τιμή",
+        "urlarg_names": [
+          "price"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "registration",
+        "type": "VehicleRegistrationSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "2027",
+              "v": "2027"
+            },
+            {
+              "n": "2026",
+              "v": "2026"
+            },
+            {
+              "n": "2025",
+              "v": "2025"
+            },
+            {
+              "n": "2024",
+              "v": "2024"
+            },
+            {
+              "n": "2023",
+              "v": "2023"
+            },
+            {
+              "n": "2022",
+              "v": "2022"
+            },
+            {
+              "n": "2021",
+              "v": "2021"
+            },
+            {
+              "n": "2020",
+              "v": "2020"
+            },
+            {
+              "n": "2019",
+              "v": "2019"
+            },
+            {
+              "n": "2018",
+              "v": "2018"
+            },
+            {
+              "n": "2017",
+              "v": "2017"
+            },
+            {
+              "n": "2016",
+              "v": "2016"
+            },
+            {
+              "n": "2015",
+              "v": "2015"
+            },
+            {
+              "n": "2014",
+              "v": "2014"
+            },
+            {
+              "n": "2013",
+              "v": "2013"
+            },
+            {
+              "n": "2012",
+              "v": "2012"
+            },
+            {
+              "n": "2011",
+              "v": "2011"
+            },
+            {
+              "n": "2010",
+              "v": "2010"
+            },
+            {
+              "n": "2009",
+              "v": "2009"
+            },
+            {
+              "n": "2008",
+              "v": "2008"
+            },
+            {
+              "n": "2007",
+              "v": "2007"
+            },
+            {
+              "n": "2006",
+              "v": "2006"
+            },
+            {
+              "n": "2005",
+              "v": "2005"
+            },
+            {
+              "n": "2004",
+              "v": "2004"
+            },
+            {
+              "n": "2003",
+              "v": "2003"
+            },
+            {
+              "n": "2002",
+              "v": "2002"
+            },
+            {
+              "n": "2001",
+              "v": "2001"
+            },
+            {
+              "n": "2000",
+              "v": "2000"
+            },
+            {
+              "n": "1999",
+              "v": "1999"
+            },
+            {
+              "n": "1998",
+              "v": "1998"
+            },
+            {
+              "n": "1997",
+              "v": "1997"
+            },
+            {
+              "n": "1996",
+              "v": "1996"
+            },
+            {
+              "n": "1995",
+              "v": "1995"
+            },
+            {
+              "n": "1994",
+              "v": "1994"
+            },
+            {
+              "n": "1993",
+              "v": "1993"
+            },
+            {
+              "n": "1992",
+              "v": "1992"
+            },
+            {
+              "n": "1991",
+              "v": "1991"
+            },
+            {
+              "n": "1990",
+              "v": "1990"
+            },
+            {
+              "n": "1985",
+              "v": "1985"
+            },
+            {
+              "n": "1980",
+              "v": "1980"
+            },
+            {
+              "n": "1975",
+              "v": "1975"
+            },
+            {
+              "n": "1970",
+              "v": "1970"
+            },
+            {
+              "n": "1965",
+              "v": "1965"
+            },
+            {
+              "n": "1960",
+              "v": "1960"
+            },
+            {
+              "n": "1900",
+              "v": "1900"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Χρονολογία",
+        "urlarg_names": [
+          "registration"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          },
+          "prices_per_year": null
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": true,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "category",
+        "type": "CategoryTreeSearchHandler",
+        "searchables": [
+          {
+            "n": "Buggy",
+            "v": 15438,
+            "c": 164,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15438"
+          },
+          {
+            "n": "Cafe Racer",
+            "v": 15814,
+            "c": 1460,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15814"
+          },
+          {
+            "n": "Cruiser",
+            "v": 15926,
+            "c": 369,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15926"
+          },
+          {
+            "n": "Custom",
+            "v": 15220,
+            "c": 897,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15220"
+          },
+          {
+            "n": "Enduro",
+            "v": 15231,
+            "c": 1631,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15231"
+          },
+          {
+            "n": "Mini..moto",
+            "v": 15432,
+            "c": 487,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15432"
+          },
+          {
+            "n": "Motocross",
+            "v": 15227,
+            "c": 1096,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15227"
+          },
+          {
+            "n": "Naked",
+            "v": 15426,
+            "c": 4267,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15426"
+          },
+          {
+            "n": "On / Off",
+            "v": 15230,
+            "c": 8758,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15230"
+          },
+          {
+            "n": "Roller / Scooter",
+            "v": 15224,
+            "c": 24447,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15224"
+          },
+          {
+            "n": "Sport Touring",
+            "v": 15424,
+            "c": 4265,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15424"
+          },
+          {
+            "n": "Super Motard",
+            "v": 15223,
+            "c": 847,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15223"
+          },
+          {
+            "n": "Super Sport",
+            "v": 15423,
+            "c": 1946,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15423"
+          },
+          {
+            "n": "Trial",
+            "v": 15876,
+            "c": 55,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15876"
+          },
+          {
+            "n": "Utv Side By Side",
+            "v": 15836,
+            "c": 147,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15836"
+          },
+          {
+            "n": "Αμαξίδιο Ηλεκτρικό",
+            "v": 15854,
+            "c": 286,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15854"
+          },
+          {
+            "n": "Μηχανή Δρόμου",
+            "v": 15229,
+            "c": 2014,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15229"
+          },
+          {
+            "n": "Μοτοποδήλατο",
+            "v": 15228,
+            "c": 585,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15228"
+          },
+          {
+            "n": "Παπί",
+            "v": 15225,
+            "c": 4445,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15225"
+          },
+          {
+            "n": "Τετράτροχη-Atv",
+            "v": 15219,
+            "c": 1125,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15219"
+          },
+          {
+            "n": "Τρίτροχη",
+            "v": 15226,
+            "c": 318,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15226"
+          },
+          {
+            "n": "Τσόπερ",
+            "v": 15232,
+            "c": 711,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15232"
+          },
+          {
+            "n": "Άλλο",
+            "v": 15221,
+            "c": 1158,
+            "hc": false,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": "/classifieds/bikes/?category=15221"
+          }
+        ],
+        "human_name": "Κατηγορία",
+        "urlarg_names": [
+          "category",
+          "subcategory",
+          "c",
+          "ca"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": [
+          15002
+        ],
+        "facetable": true,
+        "values": {
+          "human_params": [
+            {
+              "name": "Μοτοσυκλέτες",
+              "value": 15002,
+              "seo_name": null,
+              "is_unselectable": false,
+              "selected_urlarg_value_pairs": [],
+              "urlarg": null,
+              "deselect_params": [
+                {
+                  "name": "category",
+                  "value": [
+                    "15000",
+                    "20001"
+                  ]
+                }
+              ]
+            }
+          ],
+          "params": [
+            [
+              "category",
+              15002
+            ]
+          ],
+          "selected": [
+            15000,
+            20001,
+            15002
+          ],
+          "values_tree": [],
+          "selected_children": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "multicheck": false,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "mileage",
+        "type": "RangeSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "0 χλμ",
+              "v": "0"
+            },
+            {
+              "n": "500 χλμ",
+              "v": "500"
+            },
+            {
+              "n": "1.000 χλμ",
+              "v": "1000"
+            },
+            {
+              "n": "1.500 χλμ",
+              "v": "1500"
+            },
+            {
+              "n": "2.000 χλμ",
+              "v": "2000"
+            },
+            {
+              "n": "3.000 χλμ",
+              "v": "3000"
+            },
+            {
+              "n": "4.000 χλμ",
+              "v": "4000"
+            },
+            {
+              "n": "5.000 χλμ",
+              "v": "5000"
+            },
+            {
+              "n": "6.000 χλμ",
+              "v": "6000"
+            },
+            {
+              "n": "7.000 χλμ",
+              "v": "7000"
+            },
+            {
+              "n": "8.000 χλμ",
+              "v": "8000"
+            },
+            {
+              "n": "9.000 χλμ",
+              "v": "9000"
+            },
+            {
+              "n": "10.000 χλμ",
+              "v": "10000"
+            },
+            {
+              "n": "15.000 χλμ",
+              "v": "15000"
+            },
+            {
+              "n": "20.000 χλμ",
+              "v": "20000"
+            },
+            {
+              "n": "25.000 χλμ",
+              "v": "25000"
+            },
+            {
+              "n": "30.000 χλμ",
+              "v": "30000"
+            },
+            {
+              "n": "40.000 χλμ",
+              "v": "40000"
+            },
+            {
+              "n": "50.000 χλμ",
+              "v": "50000"
+            },
+            {
+              "n": "60.000 χλμ",
+              "v": "60000"
+            },
+            {
+              "n": "70.000 χλμ",
+              "v": "70000"
+            },
+            {
+              "n": "80.000 χλμ",
+              "v": "80000"
+            },
+            {
+              "n": "90.000 χλμ",
+              "v": "90000"
+            },
+            {
+              "n": "100.000 χλμ",
+              "v": "100000"
+            },
+            {
+              "n": "125.000 χλμ",
+              "v": "125000"
+            },
+            {
+              "n": "150.000 χλμ",
+              "v": "150000"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Χιλιόμετρα",
+        "urlarg_names": [
+          "mileage"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": true,
+        "unit_type": "kilometers",
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "engine_size",
+        "type": "EngineSizeSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "20 cc",
+              "v": "20"
+            },
+            {
+              "n": "40 cc",
+              "v": "40"
+            },
+            {
+              "n": "60 cc",
+              "v": "60"
+            },
+            {
+              "n": "80 cc",
+              "v": "80"
+            },
+            {
+              "n": "100 cc",
+              "v": "100"
+            },
+            {
+              "n": "125 cc",
+              "v": "125"
+            },
+            {
+              "n": "150 cc",
+              "v": "150"
+            },
+            {
+              "n": "200 cc",
+              "v": "200"
+            },
+            {
+              "n": "250 cc",
+              "v": "250"
+            },
+            {
+              "n": "300 cc",
+              "v": "300"
+            },
+            {
+              "n": "350 cc",
+              "v": "350"
+            },
+            {
+              "n": "450 cc",
+              "v": "450"
+            },
+            {
+              "n": "550 cc",
+              "v": "550"
+            },
+            {
+              "n": "650 cc",
+              "v": "650"
+            },
+            {
+              "n": "750 cc",
+              "v": "750"
+            },
+            {
+              "n": "800 cc",
+              "v": "800"
+            },
+            {
+              "n": "850 cc",
+              "v": "850"
+            },
+            {
+              "n": "900 cc",
+              "v": "900"
+            },
+            {
+              "n": "1.000 cc",
+              "v": "1000"
+            },
+            {
+              "n": "1.100 cc",
+              "v": "1100"
+            },
+            {
+              "n": "1.200 cc",
+              "v": "1200"
+            },
+            {
+              "n": "1.300 cc",
+              "v": "1300"
+            },
+            {
+              "n": "1.400 cc",
+              "v": "1400"
+            },
+            {
+              "n": "1.500 cc",
+              "v": "1500"
+            },
+            {
+              "n": "1.600 cc",
+              "v": "1600"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Κυβικά",
+        "urlarg_names": [
+          "engine_size"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "engine_power",
+        "type": "EnginePowerSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "2 bhp",
+              "v": "2"
+            },
+            {
+              "n": "4 bhp",
+              "v": "4"
+            },
+            {
+              "n": "6 bhp",
+              "v": "6"
+            },
+            {
+              "n": "8 bhp",
+              "v": "8"
+            },
+            {
+              "n": "10 bhp",
+              "v": "10"
+            },
+            {
+              "n": "15 bhp",
+              "v": "15"
+            },
+            {
+              "n": "20 bhp",
+              "v": "20"
+            },
+            {
+              "n": "25 bhp",
+              "v": "25"
+            },
+            {
+              "n": "30 bhp",
+              "v": "30"
+            },
+            {
+              "n": "33 bhp",
+              "v": "33"
+            },
+            {
+              "n": "40 bhp",
+              "v": "40"
+            },
+            {
+              "n": "50 bhp",
+              "v": "50"
+            },
+            {
+              "n": "60 bhp",
+              "v": "60"
+            },
+            {
+              "n": "70 bhp",
+              "v": "70"
+            },
+            {
+              "n": "80 bhp",
+              "v": "80"
+            },
+            {
+              "n": "90 bhp",
+              "v": "90"
+            },
+            {
+              "n": "100 bhp",
+              "v": "100"
+            },
+            {
+              "n": "125 bhp",
+              "v": "125"
+            },
+            {
+              "n": "150 bhp",
+              "v": "150"
+            },
+            {
+              "n": "175 bhp",
+              "v": "175"
+            },
+            {
+              "n": "200 bhp",
+              "v": "200"
+            },
+            {
+              "n": "250 bhp",
+              "v": "250"
+            },
+            {
+              "n": "300 bhp",
+              "v": "300"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Ιπποδύναμη",
+        "urlarg_names": [
+          "engine_power"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "fuel_type",
+        "type": "FuelTypeSearchHandler",
+        "searchables": [
+          {
+            "n": "Ηλεκτρικό",
+            "v": 3,
+            "c": 1790
+          },
+          {
+            "n": "Βενζίνη",
+            "v": 1,
+            "c": 59524
+          },
+          {
+            "n": "Πετρέλαιο",
+            "v": 2,
+            "c": 53
+          },
+          {
+            "n": "Άλλο",
+            "v": 6,
+            "c": 111
+          }
+        ],
+        "human_name": "Καύσιμο",
+        "urlarg_names": [
+          "fuel_type"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": true,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "features",
+        "type": "VehicleFeaturesSearchHandler",
+        "searchables": [
+          {
+            "n": "ABS",
+            "v": "1016",
+            "c": 17536
+          },
+          {
+            "n": "Ανταλλαγή με moto δεκτή",
+            "v": "1079",
+            "c": 14760
+          },
+          {
+            "n": "Δίχρονο",
+            "v": "1114",
+            "c": 813
+          },
+          {
+            "n": "Τετράχρονο",
+            "v": "1216",
+            "c": 15373
+          },
+          {
+            "n": "Ανταλλαγή με αυτοκίνητο",
+            "v": "1080",
+            "c": 3002
+          },
+          {
+            "n": "4χ4",
+            "v": "1009",
+            "c": 500
+          },
+          {
+            "n": "Αυτόματο",
+            "v": "1094",
+            "c": 10515
+          },
+          {
+            "n": "Ηλεκτρική μίζα",
+            "v": "1133",
+            "c": 19108
+          },
+          {
+            "n": "Αντίκα-κλασικό",
+            "v": "1086",
+            "c": 928
+          },
+          {
+            "n": "Βιβλίο service",
+            "v": "1100",
+            "c": 13538
+          },
+          {
+            "n": "Cbs",
+            "v": "1264",
+            "c": 2861
+          },
+          {
+            "n": "Cruise control",
+            "v": "1279",
+            "c": 3019
+          },
+          {
+            "n": "Injection",
+            "v": "1250",
+            "c": 16116
+          },
+          {
+            "n": "Kick-starter",
+            "v": "1038",
+            "c": 2905
+          },
+          {
+            "n": "Remote control",
+            "v": "1047",
+            "c": 1575
+          },
+          {
+            "n": "Tcs-tractioncontrol",
+            "v": "1053",
+            "c": 6600
+          },
+          {
+            "n": "Top box-μπαγκαζιέρα",
+            "v": "1056",
+            "c": 5729
+          },
+          {
+            "n": "Trip computer",
+            "v": "1057",
+            "c": 7128
+          },
+          {
+            "n": "Όπισθεν",
+            "v": "1180",
+            "c": 843
+          },
+          {
+            "n": "Αγωνιστικό / trackbike",
+            "v": "5013",
+            "c": 230
+          },
+          {
+            "n": "Αερανάρτηση",
+            "v": "1064",
+            "c": 261
+          },
+          {
+            "n": "Ανταλλαγή με σκάφος",
+            "v": "1082",
+            "c": 772
+          },
+          {
+            "n": "Δερμάτινη σέλα",
+            "v": "1309",
+            "c": 3984
+          },
+          {
+            "n": "Δυνατότητα ενοικίασης",
+            "v": "1117",
+            "c": 75
+          },
+          {
+            "n": "Εισαγωγής",
+            "v": "1121",
+            "c": 780
+          },
+          {
+            "n": "Εκθεσιακό",
+            "v": "1122",
+            "c": 2233
+          },
+          {
+            "n": "Ελληνικής αντιπροσωπείας",
+            "v": "1252",
+            "c": 15403
+          },
+          {
+            "n": "Εξάτμιση ειδική",
+            "v": "1124",
+            "c": 2959
+          },
+          {
+            "n": "Ζάντες ακτινωτές",
+            "v": "1125",
+            "c": 3999
+          },
+          {
+            "n": "Ζάντες χυτές",
+            "v": "1127",
+            "c": 8012
+          },
+          {
+            "n": "Ζελατίνα",
+            "v": "1128",
+            "c": 8951
+          },
+          {
+            "n": "Ημιαυτόματο",
+            "v": "1136",
+            "c": 1447
+          },
+          {
+            "n": "Ηχοσύστημα",
+            "v": "1310",
+            "c": 193
+          },
+          {
+            "n": "Θερμαινόμενες χούφτες",
+            "v": "1138",
+            "c": 2304
+          },
+          {
+            "n": "Θερμαινόμενη σέλα",
+            "v": "1311",
+            "c": 779
+          },
+          {
+            "n": "Κάγκελα προστασίας",
+            "v": "1141",
+            "c": 3605
+          },
+          {
+            "n": "Κάθισμα μοτοσυκλέτας",
+            "v": "1312",
+            "c": 1240
+          },
+          {
+            "n": "Καρμπυρατέρ",
+            "v": "1255",
+            "c": 1613
+          },
+          {
+            "n": "Καταλύτης",
+            "v": "1152",
+            "c": 4313
+          },
+          {
+            "n": "Μπάρες",
+            "v": "1172",
+            "c": 1588
+          },
+          {
+            "n": "Πλάτη σέλας",
+            "v": "1313",
+            "c": 1255
+          },
+          {
+            "n": "Πλαινό καλάθι-sidecar",
+            "v": "1256",
+            "c": 90
+          },
+          {
+            "n": "Ποδιά κινητήρα",
+            "v": "1189",
+            "c": 3991
+          },
+          {
+            "n": "Στάντ κεντρικό",
+            "v": "1204",
+            "c": 14074
+          },
+          {
+            "n": "Στάντ πλαινό",
+            "v": "1205",
+            "c": 17939
+          },
+          {
+            "n": "Συναγερμός",
+            "v": "1208",
+            "c": 6422
+          },
+          {
+            "n": "Σχάρα",
+            "v": "1210",
+            "c": 6766
+          },
+          {
+            "n": "Τιμή χωρίς ΦΠΑ",
+            "v": "1221",
+            "c": 358
+          },
+          {
+            "n": "Φώτα LED",
+            "v": "1235",
+            "c": 14355
+          },
+          {
+            "n": "Φώτα xenon",
+            "v": "1236",
+            "c": 789
+          },
+          {
+            "n": "Χωρίς άδεια κυκλοφορίας",
+            "v": "1323",
+            "c": 181
+          }
+        ],
+        "human_name": "Ιδιαιτερότητες",
+        "urlarg_names": [
+          "features"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "gearbox_type",
+        "type": "KeyValueSearchHandler",
+        "searchables": [
+          {
+            "n": "Χειροκίνητο",
+            "v": "manual",
+            "c": 22273
+          },
+          {
+            "n": "Αυτόματο",
+            "v": "automatic",
+            "c": 16754
+          },
+          {
+            "n": "Ημιαυτόματο",
+            "v": "semiauto",
+            "c": 2700
+          }
+        ],
+        "human_name": "Σασμάν",
+        "urlarg_names": [
+          "gearbox_type"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "euroclass",
+        "type": "KeyValueSearchHandler",
+        "searchables": [
+          {
+            "n": "Euro 1",
+            "v": 1,
+            "c": 395
+          },
+          {
+            "n": "Euro 2",
+            "v": 2,
+            "c": 202
+          },
+          {
+            "n": "Euro 3",
+            "v": 3,
+            "c": 720
+          },
+          {
+            "n": "Euro 4",
+            "v": 4,
+            "c": 1211
+          },
+          {
+            "n": "Euro 5",
+            "v": 5,
+            "c": 5387
+          },
+          {
+            "n": "Euro 6",
+            "v": 6,
+            "c": 1249
+          },
+          {
+            "n": "Euro 6e",
+            "v": 7,
+            "c": 90
+          },
+          {
+            "n": "Euro 7",
+            "v": 8,
+            "c": 76
+          }
+        ],
+        "human_name": "Κλάση ρύπων",
+        "urlarg_names": [
+          "euroclass"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "cylinders",
+        "type": "RangeSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "0",
+              "v": "0"
+            },
+            {
+              "n": "1",
+              "v": "1"
+            },
+            {
+              "n": "2",
+              "v": "2"
+            },
+            {
+              "n": "3",
+              "v": "3"
+            },
+            {
+              "n": "4",
+              "v": "4"
+            },
+            {
+              "n": "5",
+              "v": "5"
+            },
+            {
+              "n": "6",
+              "v": "6"
+            },
+            {
+              "n": "7",
+              "v": "7"
+            },
+            {
+              "n": "8",
+              "v": "8"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Αριθμός κυλίνδρων",
+        "urlarg_names": [
+          "cylinders"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "final_drive",
+        "type": "KeyValueSearchHandler",
+        "searchables": [
+          {
+            "n": "Αλυσίδα",
+            "v": "chain",
+            "c": 5261
+          },
+          {
+            "n": "Ιμάντας",
+            "v": "belt",
+            "c": 2910
+          },
+          {
+            "n": "Άξονας",
+            "v": "shaft",
+            "c": 525
+          }
+        ],
+        "human_name": "Μετάδοση κίνησης",
+        "urlarg_names": [
+          "final_drive"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "circulation_tax",
+        "type": "CirculationTaxSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "10 €",
+              "v": "10"
+            },
+            {
+              "n": "20 €",
+              "v": "20"
+            },
+            {
+              "n": "30 €",
+              "v": "30"
+            },
+            {
+              "n": "40 €",
+              "v": "40"
+            },
+            {
+              "n": "50 €",
+              "v": "50"
+            },
+            {
+              "n": "75 €",
+              "v": "75"
+            },
+            {
+              "n": "100 €",
+              "v": "100"
+            },
+            {
+              "n": "150 €",
+              "v": "150"
+            },
+            {
+              "n": "200 €",
+              "v": "200"
+            },
+            {
+              "n": "300 €",
+              "v": "300"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Τέλη κυκλοφορίας",
+        "urlarg_names": [
+          "circulation_tax"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "location2",
+        "type": "Location2SearchHandler",
+        "searchables": [
+          {
+            "n": "Ήπειρος",
+            "v": 7,
+            "c": 1265,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Αττική",
+            "v": 3,
+            "c": 28497,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Βόρειο Αιγαίο",
+            "v": 10,
+            "c": 835,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Δωδεκάνησα",
+            "v": 12,
+            "c": 955,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Εύβοια",
+            "v": 9,
+            "c": 733,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Θεσσαλία",
+            "v": 2,
+            "c": 2974,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Θράκη",
+            "v": 5,
+            "c": 1645,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Ιόνια Νησία",
+            "v": 11,
+            "c": 816,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Κρήτη",
+            "v": 4,
+            "c": 3454,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Κυκλάδες",
+            "v": 13,
+            "c": 614,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Μακεδονία - Δυτική",
+            "v": 15,
+            "c": 983,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Μακεδονία - Κεντρική",
+            "v": 14,
+            "c": 11342,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Πελοπόννησος",
+            "v": 8,
+            "c": 5574,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Στερεά Ελλάδα",
+            "v": 6,
+            "c": 1783,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": false
+          },
+          {
+            "n": "Εξωτερικό",
+            "v": 16,
+            "c": 0,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": true
+          },
+          {
+            "n": "Κύπρος",
+            "v": 17,
+            "c": 8,
+            "k": null,
+            "hc": null,
+            "urlarg_modifier": null,
+            "redirect_url": null,
+            "is_top": false,
+            "seo_url": null,
+            "is_country": true
+          }
+        ],
+        "human_name": "Τ.Κ. ή τοποθεσία",
+        "urlarg_names": [
+          "location2",
+          "postcode"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": [],
+          "values_tree": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "exterior_color",
+        "type": "ExteriorColorSearchHandler",
+        "searchables": [
+          {
+            "n": "Άσπρο",
+            "v": 9,
+            "c": 8858
+          },
+          {
+            "n": "Ασημί",
+            "v": 15,
+            "c": 3141
+          },
+          {
+            "n": "Γαλάζιο",
+            "v": 25,
+            "c": 663
+          },
+          {
+            "n": "Γκρι",
+            "v": 19,
+            "c": 7087
+          },
+          {
+            "n": "Κίτρινο",
+            "v": 3,
+            "c": 655
+          },
+          {
+            "n": "Καφέ",
+            "v": 17,
+            "c": 398
+          },
+          {
+            "n": "Κόκκινο",
+            "v": 1,
+            "c": 4027
+          },
+          {
+            "n": "Κόκκινο σκούρο",
+            "v": 11,
+            "c": 1003
+          },
+          {
+            "n": "Λεμονί",
+            "v": 13,
+            "c": 19
+          },
+          {
+            "n": "Μαύρο",
+            "v": 8,
+            "c": 22376
+          },
+          {
+            "n": "Μοβ-βιολετί",
+            "v": 14,
+            "c": 146
+          },
+          {
+            "n": "Μπεζ",
+            "v": 18,
+            "c": 484
+          },
+          {
+            "n": "Μπλε",
+            "v": 23,
+            "c": 4024
+          },
+          {
+            "n": "Μπλε σκούρο",
+            "v": 10,
+            "c": 1774
+          },
+          {
+            "n": "Μπορντό",
+            "v": 26,
+            "c": 481
+          },
+          {
+            "n": "Πορτοκαλί",
+            "v": 12,
+            "c": 1642
+          },
+          {
+            "n": "Πράσινο",
+            "v": 4,
+            "c": 1308
+          },
+          {
+            "n": "Πράσινο σκούρο",
+            "v": 7,
+            "c": 1005
+          },
+          {
+            "n": "Ροζ",
+            "v": 16,
+            "c": 38
+          },
+          {
+            "n": "Χρυσαφί",
+            "v": 20,
+            "c": 266
+          },
+          {
+            "n": "Χρώμιο",
+            "v": 24,
+            "c": 47
+          },
+          {
+            "n": "Άλλο",
+            "v": 21,
+            "c": 2036
+          }
+        ],
+        "human_name": "Χρώμα",
+        "urlarg_names": [
+          "exterior_color"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "previous_owners",
+        "type": "RangeSearchHandler",
+        "searchables": {
+          "values": [
+            {
+              "n": "0",
+              "v": "0"
+            },
+            {
+              "n": "1",
+              "v": "1"
+            },
+            {
+              "n": "2",
+              "v": "2"
+            },
+            {
+              "n": "3",
+              "v": "3"
+            },
+            {
+              "n": "4",
+              "v": "4"
+            },
+            {
+              "n": "5",
+              "v": "5"
+            },
+            {
+              "n": "6",
+              "v": "6"
+            },
+            {
+              "n": "7",
+              "v": "7"
+            },
+            {
+              "n": "8",
+              "v": "8"
+            },
+            {
+              "n": "9",
+              "v": "9"
+            },
+            {
+              "n": "10",
+              "v": "10"
+            }
+          ],
+          "ranges": []
+        },
+        "human_name": "Σύνολο κατόχων",
+        "urlarg_names": [
+          "previous_owners"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "crashed",
+        "type": "CrashedSearchHandler",
+        "searchables": [
+          {
+            "n": "Με ζημιά",
+            "v": "t",
+            "c": -1
+          },
+          {
+            "n": "Χωρίς ζημιά",
+            "v": "f",
+            "c": -1
+          }
+        ],
+        "human_name": "Έχει ζημιά",
+        "urlarg_names": [
+          "crashed",
+          "significant_damage"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "kteo",
+        "type": "VehicleKteoSearchHandler",
+        "searchables": [
+          {
+            "n": "Πάνω από 1 μήνα",
+            "v": 30
+          },
+          {
+            "n": "Πάνω από 2 μήνες",
+            "v": 60
+          },
+          {
+            "n": "Πάνω από 3 μήνες",
+            "v": 90
+          },
+          {
+            "n": "Πάνω από 6 μήνες",
+            "v": 180
+          },
+          {
+            "n": "Πάνω από 9 μήνες",
+            "v": 270
+          }
+        ],
+        "human_name": "ΚΤΕΟ",
+        "urlarg_names": [
+          "kteo"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "exterior_color_type",
+        "type": "ExteriorColorTypeSearchHandler",
+        "searchables": [
+          {
+            "n": "Δίχρωμο",
+            "v": "dual_color",
+            "c": 2204
+          },
+          {
+            "n": "Ματ",
+            "v": "matte",
+            "c": 6108
+          },
+          {
+            "n": "Μεταλλικό",
+            "v": "metallic",
+            "c": 16335
+          },
+          {
+            "n": "Περλέ",
+            "v": "pearl",
+            "c": 1404
+          }
+        ],
+        "human_name": "Τύπος χρώματος",
+        "urlarg_names": [
+          "exterior_color_type"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "feature_tags",
+        "type": "FeatureTagsSearchHandler",
+        "searchables": null,
+        "human_name": "Χαρακτηριστικά",
+        "urlarg_names": [
+          "feature_tags"
+        ],
+        "visible": false,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "leasing_extras",
+        "type": "LeasingExtrasSearchHandler",
+        "searchables": [
+          {
+            "n": "Αλλαγή ελαστικών",
+            "v": 6,
+            "c": 37
+          },
+          {
+            "n": "Αντικατάσταση",
+            "v": 4,
+            "c": 10
+          },
+          {
+            "n": "Μικτή ασφάλιση",
+            "v": 8,
+            "c": 3
+          },
+          {
+            "n": "Οδική βοήθεια",
+            "v": 5,
+            "c": 22
+          },
+          {
+            "n": "Πλήρη ασφάλιση",
+            "v": 2,
+            "c": 49
+          },
+          {
+            "n": "Συντήρηση και επισκευή",
+            "v": 1,
+            "c": 10
+          },
+          {
+            "n": "Τέλη κυκλοφορίας",
+            "v": 3,
+            "c": 48
+          }
+        ],
+        "human_name": "Ιδιαιτερότητες leasing",
+        "urlarg_names": [
+          "leasing-extra"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "click_and_collect",
+        "type": "ClickAndCollectSearchHandler",
+        "searchables": [
+          {
+            "n": "Ναι",
+            "v": "1",
+            "c": 0
+          },
+          {
+            "n": "Όχι",
+            "v": "0",
+            "c": 61478
+          }
+        ],
+        "human_name": "Πληρωμή online και συλλογή από το κατάστημα",
+        "urlarg_names": [
+          "click_and_collect"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "value": false,
+          "true_count": 0,
+          "false_count": 61478,
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "discount",
+        "type": "DiscountSearchHandler",
+        "searchables": {
+          "values": [],
+          "ranges": []
+        },
+        "human_name": "Μόνο με έκπτωση",
+        "urlarg_names": [
+          "discount"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          },
+          "value": null,
+          "discounts_seo_url": "/deals/oximata/bike/?category=15002&discountsonly=1",
+          "discounts_count": 486
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "leasing_options",
+        "type": "LeasingOptionsSearchHandler",
+        "searchables": {
+          "lease": [
+            {
+              "n": "0 €",
+              "v": 0,
+              "c": -1
+            },
+            {
+              "n": "50 €",
+              "v": 50,
+              "c": -1
+            },
+            {
+              "n": "100 €",
+              "v": 100,
+              "c": -1
+            },
+            {
+              "n": "150 €",
+              "v": 150,
+              "c": -1
+            },
+            {
+              "n": "200 €",
+              "v": 200,
+              "c": -1
+            },
+            {
+              "n": "250 €",
+              "v": 250,
+              "c": -1
+            },
+            {
+              "n": "300 €",
+              "v": 300,
+              "c": -1
+            },
+            {
+              "n": "350 €",
+              "v": 350,
+              "c": -1
+            },
+            {
+              "n": "400 €",
+              "v": 400,
+              "c": -1
+            },
+            {
+              "n": "450 €",
+              "v": 450,
+              "c": -1
+            },
+            {
+              "n": "500 €",
+              "v": 500,
+              "c": -1
+            },
+            {
+              "n": "600 €",
+              "v": 600,
+              "c": -1
+            },
+            {
+              "n": "700 €",
+              "v": 700,
+              "c": -1
+            },
+            {
+              "n": "800 €",
+              "v": 800,
+              "c": -1
+            },
+            {
+              "n": "900 €",
+              "v": 900,
+              "c": -1
+            },
+            {
+              "n": "1.000 €",
+              "v": 1000,
+              "c": -1
+            }
+          ],
+          "downpayment": [
+            {
+              "n": "0 €",
+              "v": 0,
+              "c": -1
+            },
+            {
+              "n": "200 €",
+              "v": 200,
+              "c": -1
+            },
+            {
+              "n": "400 €",
+              "v": 400,
+              "c": -1
+            },
+            {
+              "n": "600 €",
+              "v": 600,
+              "c": -1
+            },
+            {
+              "n": "800 €",
+              "v": 800,
+              "c": -1
+            },
+            {
+              "n": "1.000 €",
+              "v": 1000,
+              "c": -1
+            },
+            {
+              "n": "1.250 €",
+              "v": 1250,
+              "c": -1
+            },
+            {
+              "n": "1.500 €",
+              "v": 1500,
+              "c": -1
+            },
+            {
+              "n": "1.750 €",
+              "v": 1750,
+              "c": -1
+            },
+            {
+              "n": "2.000 €",
+              "v": 2000,
+              "c": -1
+            },
+            {
+              "n": "2.500 €",
+              "v": 2500,
+              "c": -1
+            },
+            {
+              "n": "3.000 €",
+              "v": 3000,
+              "c": -1
+            },
+            {
+              "n": "4.000 €",
+              "v": 4000,
+              "c": -1
+            },
+            {
+              "n": "5.000 €",
+              "v": 5000,
+              "c": -1
+            }
+          ],
+          "mileage": [
+            {
+              "n": "6.000 Χλμ",
+              "v": 6000,
+              "c": -1
+            },
+            {
+              "n": "8.000 Χλμ",
+              "v": 8000,
+              "c": -1
+            },
+            {
+              "n": "10.000 Χλμ",
+              "v": 10000,
+              "c": -1
+            },
+            {
+              "n": "12.000 Χλμ",
+              "v": 12000,
+              "c": -1
+            }
+          ],
+          "duration": [
+            {
+              "n": "1 Μήνας",
+              "v": 1,
+              "c": -1
+            },
+            {
+              "n": "2 Μήνες",
+              "v": 2,
+              "c": -1
+            },
+            {
+              "n": "3 Μήνες",
+              "v": 3,
+              "c": -1
+            },
+            {
+              "n": "4 Μήνες",
+              "v": 4,
+              "c": -1
+            },
+            {
+              "n": "5 Μήνες",
+              "v": 5,
+              "c": -1
+            },
+            {
+              "n": "6 Μήνες",
+              "v": 6,
+              "c": -1
+            },
+            {
+              "n": "12 Μήνες",
+              "v": 12,
+              "c": -1
+            },
+            {
+              "n": "24 Μήνες",
+              "v": 24,
+              "c": -1
+            },
+            {
+              "n": "36 Μήνες",
+              "v": 36,
+              "c": -1
+            }
+          ]
+        },
+        "human_name": "Επιλογές leasing",
+        "urlarg_names": [
+          "duration",
+          "lease",
+          "lease-downpayment",
+          "yearly-mileage",
+          "with-vat"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "duration": null,
+            "yearly-mileage": null,
+            "lease-downpayment-from": null,
+            "lease-downpayment-to": null,
+            "lease-from": null,
+            "lease-to": null,
+            "with-vat": false
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "home_delivery",
+        "type": "HomeDeliverySearchHandler",
+        "searchables": [
+          {
+            "n": "Ναι",
+            "v": "1",
+            "c": 2205
+          },
+          {
+            "n": "Όχι",
+            "v": "0",
+            "c": 59273
+          }
+        ],
+        "human_name": "Παράδοση στο σπίτι",
+        "urlarg_names": [
+          "home_delivery"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "value": false,
+          "true_count": 2205,
+          "false_count": 59273,
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "finance_options",
+        "type": "FinanceOptionsSearchHandler",
+        "searchables": {
+          "installments": [
+            {
+              "n": "50 €",
+              "v": 50,
+              "c": -1
+            },
+            {
+              "n": "60 €",
+              "v": 60,
+              "c": -1
+            },
+            {
+              "n": "70 €",
+              "v": 70,
+              "c": -1
+            },
+            {
+              "n": "80 €",
+              "v": 80,
+              "c": -1
+            },
+            {
+              "n": "90 €",
+              "v": 90,
+              "c": -1
+            },
+            {
+              "n": "100 €",
+              "v": 100,
+              "c": -1
+            },
+            {
+              "n": "125 €",
+              "v": 125,
+              "c": -1
+            },
+            {
+              "n": "150 €",
+              "v": 150,
+              "c": -1
+            },
+            {
+              "n": "175 €",
+              "v": 175,
+              "c": -1
+            },
+            {
+              "n": "200 €",
+              "v": 200,
+              "c": -1
+            },
+            {
+              "n": "225 €",
+              "v": 225,
+              "c": -1
+            },
+            {
+              "n": "250 €",
+              "v": 250,
+              "c": -1
+            },
+            {
+              "n": "275 €",
+              "v": 275,
+              "c": -1
+            },
+            {
+              "n": "300 €",
+              "v": 300,
+              "c": -1
+            },
+            {
+              "n": "350 €",
+              "v": 350,
+              "c": -1
+            },
+            {
+              "n": "400 €",
+              "v": 400,
+              "c": -1
+            },
+            {
+              "n": "450 €",
+              "v": 450,
+              "c": -1
+            },
+            {
+              "n": "500 €",
+              "v": 500,
+              "c": -1
+            },
+            {
+              "n": "550 €",
+              "v": 550,
+              "c": -1
+            },
+            {
+              "n": "600 €",
+              "v": 600,
+              "c": -1
+            },
+            {
+              "n": "650 €",
+              "v": 650,
+              "c": -1
+            },
+            {
+              "n": "700 €",
+              "v": 700,
+              "c": -1
+            },
+            {
+              "n": "750 €",
+              "v": 750,
+              "c": -1
+            },
+            {
+              "n": "800 €",
+              "v": 800,
+              "c": -1
+            },
+            {
+              "n": "850 €",
+              "v": 850,
+              "c": -1
+            },
+            {
+              "n": "900 €",
+              "v": 900,
+              "c": -1
+            },
+            {
+              "n": "950 €",
+              "v": 950,
+              "c": -1
+            },
+            {
+              "n": "1.000 €",
+              "v": 1000,
+              "c": -1
+            },
+            {
+              "n": "1.100 €",
+              "v": 1100,
+              "c": -1
+            },
+            {
+              "n": "1.200 €",
+              "v": 1200,
+              "c": -1
+            },
+            {
+              "n": "1.300 €",
+              "v": 1300,
+              "c": -1
+            },
+            {
+              "n": "1.400 €",
+              "v": 1400,
+              "c": -1
+            },
+            {
+              "n": "1.500 €",
+              "v": 1500,
+              "c": -1
+            }
+          ]
+        },
+        "human_name": "Επιλογές χρηματοδότησης",
+        "urlarg_names": [
+          "installments",
+          "installment",
+          "downpayment"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15000
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "installment-from": null,
+            "installment-to": null,
+            "installments": null,
+            "downpayment": null
+          },
+          "bounds": {
+            "installments": {
+              "min": 1,
+              "max": 120,
+              "default": 60
+            },
+            "downpayment": {
+              "default": 1000
+            }
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "for_dealers",
+        "type": "ForDealersSearchHandler",
+        "searchables": null,
+        "human_name": "Αγγελίες για εμπόρους",
+        "urlarg_names": [
+          "for-dealers"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "selected": false
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "finance",
+        "type": "FinanceSearchHandler",
+        "searchables": [
+          {
+            "n": "Πιστωτική κάρτα δεκτή",
+            "v": "credit_card_accepted",
+            "c": 8738
+          },
+          {
+            "n": "Γραμμάτια δεκτά",
+            "v": "notes_accepted",
+            "c": 597
+          }
+        ],
+        "human_name": "Τρόπος πληρωμής",
+        "urlarg_names": [
+          "payment_type",
+          "finance"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "audit_options",
+        "type": "AuditOptionsSearchHandler",
+        "searchables": [
+          {
+            "n": "Ελεγμένο",
+            "v": "has-public-certificate",
+            "c": 0
+          },
+          {
+            "n": "Προς έλεγχο",
+            "v": "accepts-audits",
+            "c": 7455
+          }
+        ],
+        "human_name": "Τεχνικοί έλεγχοι",
+        "urlarg_names": [
+          "audit-options"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 15002
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": false,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "seller_type",
+        "type": "SellerTypeSearchHandler",
+        "searchables": [
+          {
+            "n": "Έμπορος",
+            "v": "3",
+            "c": 33095
+          },
+          {
+            "n": "Ιδιώτης",
+            "v": "2",
+            "c": 28383
+          }
+        ],
+        "human_name": "Τύπος πωλητή",
+        "urlarg_names": [
+          "st",
+          "seller_type"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "google_rating",
+        "type": "GoogleRatingSearchHandler",
+        "searchables": {
+          "values": [],
+          "ranges": [
+            {
+              "n": "Πάνω από 3 αστέρια",
+              "v": ">3",
+              "c": 22868,
+              "low": 3,
+              "high": null
+            },
+            {
+              "n": "Πάνω από 4 αστέρια",
+              "v": ">4",
+              "c": 21035,
+              "low": 4,
+              "high": null
+            },
+            {
+              "n": "Πάνω από 4.5 αστέρια",
+              "v": ">4.5",
+              "c": 14938,
+              "low": 4.5,
+              "high": null
+            }
+          ]
+        },
+        "human_name": "Βαθμολογία καταστήματος",
+        "urlarg_names": [
+          "google_rating"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "low": null,
+            "high": null
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": true,
+        "unit_type": null,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": true
+      },
+      {
+        "name": "shop",
+        "type": "ShopKeyValueSearchHandler",
+        "searchables": [
+          {
+            "n": "Piaggio Βυνιος Αε",
+            "v": 3026783,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Gioulatos Used Parts",
+            "v": 4524832,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Mdn Motorcycles",
+            "v": 1004467,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Α.Μ. Παπαγεωργιου",
+            "v": 1000737,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Σπυρος Ζηκιδης",
+            "v": 1005879,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Thessmoto E.E.",
+            "v": 1000412916,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Honda Κώτσης",
+            "v": 1005708,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Mtg Motors",
+            "v": 1001654,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Βυνιος",
+            "v": 1000228145,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αφοι Μ Πολυζου Αεε",
+            "v": 1011481,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο-Κοτσαμπασακος",
+            "v": 1002105862,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Δρουλιας Παναγιωτης",
+            "v": 1002648,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Karasoultanis Piaggio Vespa Aprilia Kymco Voge Cf Moto Royal Enfield",
+            "v": 4197072,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motoplace .Gr",
+            "v": 1000833,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motocenter Χατζηπαναγιώτης",
+            "v": 1001955,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Yamaha Νουλας Οε",
+            "v": 1007771,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Mοτο Κ Βυνιος Αε",
+            "v": 1004971,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αυτοκινητα Πανταζης",
+            "v": 3027288,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Σοπελιδης Σπυρος - Kymco-Daytona-Kawasaki- Peugeot",
+            "v": 1002182,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Κωστας Βυνιος",
+            "v": 1006386,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Τσαχπινης Μοτορ",
+            "v": 1001798,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Mr Motoparts Gr",
+            "v": 1002518355,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Auto - Moto & Parts Meletiadis",
+            "v": 1002098,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Κ Βυνιος Αε",
+            "v": 1009575,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motoway",
+            "v": 4170542,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Βυνιος",
+            "v": 1000228135,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μότο Πετσας",
+            "v": 1011030,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Factory Παν Δ.Μαρινος",
+            "v": 1005886,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Skiathos Motors",
+            "v": 3026834,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "John & Louis",
+            "v": 1008389,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Στεφανης",
+            "v": 1008557,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Adamidou_Motors",
+            "v": 1001328,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motorex , Α.Ζαχαροπουλου-Β. Αυγερης Οε",
+            "v": 1000759,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Karras Pyrgos",
+            "v": 1001823,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Γεωργιος Βυνιος Αε",
+            "v": 1010063,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Honda Καρακωστας",
+            "v": 1000347,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Σταμπουλακης Αυτο - Μοτο",
+            "v": 1005357,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Αλιμουδης Αντιπροσωπειεσ: Honda-Cf Moto-Piaggio-Vespa-Royal Enfield-Aprilia-Peugeot-Gilera",
+            "v": 1003135,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Στασινος Αλεξανδρος Εε",
+            "v": 1006338,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "S-Moto",
+            "v": 1001751,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Ktm - Suzuki Patras",
+            "v": 4664749,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Ευστρατιου Αποστολος",
+            "v": 1003996,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο_Τσιβαρακης",
+            "v": 1002698128,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Louis",
+            "v": 1011234,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αφοι Κων/Νου Παπαγεωργιου Ο.Ε.",
+            "v": 1003092,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Παπαλεξανδρακης Πειραιως",
+            "v": 4801506,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Λυρης Α.Ε.",
+            "v": 1001000,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Spirit Suzuki Σταθοπουλος",
+            "v": 1008370,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Κωστας Βυνιος",
+            "v": 1004972,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Honda Μοτο Χειμωνασ-Χειμωνας Αγγελος",
+            "v": 1001844,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Gp Moto Πετριδης",
+            "v": 1001726,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motom",
+            "v": 1000343,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motoδρομιο",
+            "v": 1002066,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Kamatsos Moto",
+            "v": 1000080,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Πετροσιαν",
+            "v": 1005441,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Rider'S Market | Νικητακης",
+            "v": 1002324,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αφοι Καρανικολαου Ικε",
+            "v": 1001299,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μαλαμιδης Αθανασιος Auto- Moto Elli",
+            "v": 3026839,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motorex - Υποκαταστημα Ελ.Βενιζελου 24",
+            "v": 1008675,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Piaggio El.Theodorakis",
+            "v": 1004836,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Sviros",
+            "v": 3323909,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Βυνιος",
+            "v": 1000243075,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Καπουσης",
+            "v": 1003343,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αμεσες Αγορες Οχηματων Αυτο-Μοτο",
+            "v": 3755559,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Τσιβαρακης",
+            "v": 1000484,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Ευσταθιου Action Bikes",
+            "v": 1000375602,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Tsalikis",
+            "v": 1002708,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Haritos Moto Used",
+            "v": 1001008,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Γιαννης Χαλκιας Αεβε",
+            "v": 1008393,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Parts Glykogiannis Service",
+            "v": 1008907,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Σιδηροπουλος",
+            "v": 3027410,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Kωστας Βυνιος Αε",
+            "v": 1004973,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Nikolaos Adamakis",
+            "v": 1005666,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Βυνιος",
+            "v": 1000228136,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Ν.Οικονομου & Σια Εε",
+            "v": 1004093,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Dimitris Mitropouloς Mitropoulos",
+            "v": 3026862,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Piaggio Παπανικολάου",
+            "v": 1002841,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Yamaha Paddock Authorised Sales & Service",
+            "v": 1001784,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Προμοτο Γκινοσατης",
+            "v": 1002377,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτοσυκλετες Βυνιος",
+            "v": 3194908,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μεης Motorbikes",
+            "v": 3026708,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Center Ρουσσος Πετρος",
+            "v": 1001923,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Αραουζος Γιωργος",
+            "v": 1007114,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Gartzonikas Moto - Γκαρτζονικας Μοτο",
+            "v": 1000033760,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Goldenbikes",
+            "v": 1001557,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Τομπάζης Κωνσταντίνος",
+            "v": 1003213,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Τσουρους - Καβαλα",
+            "v": 1001659,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Θανοπουλος",
+            "v": 1001863,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτο Δαβανοπουλος",
+            "v": 3027173,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Κωστας Βυνιος Αε",
+            "v": 1009358,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motoaction",
+            "v": 1004271,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Nomikos",
+            "v": 3027586,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Bmw Motorrad, Περιστερι",
+            "v": 1000789,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motohamilakis",
+            "v": 3027508,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτοσυκλετες Βυνιος",
+            "v": 1009573,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Moto Center Νιζαμιδης",
+            "v": 1005059,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Esforce",
+            "v": 3842009,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Yamaha Κορινθος",
+            "v": 1001081,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Μοτοσυκλετες Βυνιος",
+            "v": 1011056,
+            "c": -1,
+            "user": null
+          },
+          {
+            "n": "Motospot-Chondrodimos",
+            "v": 3257449,
+            "c": -1,
+            "user": null
+          }
+        ],
+        "human_name": "Κατάστημα",
+        "urlarg_names": [
+          "shop"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": {
+            "values": [],
+            "query": null,
+            "size": 200,
+            "min_doc_count": 1,
+            "reverse": false
+          }
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "multicheck": true,
+        "search_placeholder": "Ποιον ψάχνεις;",
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "created",
+        "type": "DatetimeSearchHandler",
+        "searchables": [
+          {
+            "n": "Σημερινές",
+            "v": ">1",
+            "c": -1
+          },
+          {
+            "n": "3 μέρες",
+            "v": ">3",
+            "c": -1
+          },
+          {
+            "n": "1 εβδομάδα",
+            "v": ">7",
+            "c": -1
+          },
+          {
+            "n": "2 εβδομάδες",
+            "v": ">15",
+            "c": -1
+          }
+        ],
+        "human_name": "Καταχωρήθηκε",
+        "urlarg_names": [
+          "created"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "modified",
+        "type": "ModifiedSearchHandler",
+        "searchables": [
+          {
+            "n": "Σημερινές",
+            "v": ">1",
+            "c": -1
+          },
+          {
+            "n": "3 μέρες",
+            "v": ">3",
+            "c": -1
+          },
+          {
+            "n": "1 εβδομάδα",
+            "v": ">7",
+            "c": -1
+          },
+          {
+            "n": "2 εβδομάδες",
+            "v": ">15",
+            "c": -1
+          }
+        ],
+        "human_name": "Τελευταία αλλαγή",
+        "urlarg_names": [
+          "modified"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": true,
+        "is_important": false,
+        "strict_values": true,
+        "is_advanced": false,
+        "is_open": false
+      },
+      {
+        "name": "media_types",
+        "type": "MediaTypesSearchHandler",
+        "searchables": [
+          {
+            "n": "Με φωτογραφίες",
+            "v": "photo",
+            "c": 60794
+          },
+          {
+            "n": "Με βίντεο",
+            "v": "video",
+            "c": 4370
+          },
+          {
+            "n": "Χωρίς φωτογραφίες",
+            "v": "wo-photo",
+            "c": 684
+          },
+          {
+            "n": "Πιστοποιητικά",
+            "v": "certificates",
+            "c": 62
+          }
+        ],
+        "human_name": "Φωτογραφίες / βίντεο",
+        "urlarg_names": [
+          "media_types",
+          "hi"
+        ],
+        "visible": true,
+        "facets": {
+          "suffix": null,
+          "prefix": null
+        },
+        "tags": [],
+        "category": {
+          "id": 20001
+        },
+        "facetable": true,
+        "values": {
+          "human_params": [],
+          "params": [],
+          "selected": []
+        },
+        "is_selected": false,
+        "show_handler_name": false,
+        "is_important": false,
+        "multicheck": true,
+        "is_advanced": false,
+        "is_open": false
+      }
+    ],
+    "title": "Μοτοσυκλέτες",
+    "short_title": [
+      {
+        "name": "category",
+        "value": "Μοτοσυκλέτες"
+      }
+    ],
+    "long_title": [],
+    "category": {
+      "id": 15002,
+      "parent_id": 15000,
+      "name": "bike",
+      "human_name_plural": "Μοτοσυκλέτες",
+      "plural_name": "bikes",
+      "human_name": "Μοτοσυκλέτα",
+      "human_path": "Οχήματα » Μοτοσυκλέτα"
+    },
+    "category_ids": [
+      20001,
+      15000,
+      15002
+    ],
+    "args": {
+      "only-facets": [
+        "1"
+      ],
+      "category": [
+        "15002"
+      ]
+    },
+    "previous_search": null,
+    "search_id": "Y2F0ZWdvcnk9MTUwMDI=",
+    "can_be_saved": true,
+    "my_search_links": null,
+    "alternative_searches": [],
+    "user_owns_search": false,
+    "change_search_url": "/classifieds/bikes/search/?vtype=bike",
+    "map_search_url": "/bikes/map/?category=15002",
+    "minimap_url": "https://car.gr/api/location/map.png?bbox=28.893009715461346,13.551899413999962,46.520894233981664,36.02939941400001&width=512&height=512",
+    "ads_targetings": [
+      {
+        "name": "category",
+        "value": [
+          "15002",
+          "15000"
+        ]
+      }
+    ],
+    "new_classified_url": "/classifieds/bikes/new/",
+    "stats": {
+      "total": 61478,
+      "average_price": 4869.483197241289
+    },
+    "sellers": {
+      "total": 0
+    },
+    "products": {
+      "available": false
+    },
+    "is_favorite": false,
+    "search_subscription": {
+      "subscribable": false
+    },
+    "text_search": {
+      "searchable_categories": [
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15001
+          ],
+          "human_name": "Αυτοκίνητο",
+          "human_name_plural": "Αυτοκίνητα",
+          "id": 15001,
+          "admin_only": false,
+          "seo_url": "/classifieds/cars/?category=15001"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15002
+          ],
+          "human_name": "Μοτοσυκλέτα",
+          "human_name_plural": "Μοτοσυκλέτες",
+          "id": 15002,
+          "admin_only": false,
+          "seo_url": "/classifieds/bikes/?category=15002"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15003
+          ],
+          "human_name": "Σκάφος",
+          "human_name_plural": "Σκάφη",
+          "id": 15003,
+          "admin_only": false,
+          "seo_url": "/classifieds/boats/?category=15003"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15100,
+            15004
+          ],
+          "human_name": "Ποδήλατο - Πατίνι",
+          "human_name_plural": "Ποδήλατα - Πατίνια",
+          "id": 15004,
+          "admin_only": false,
+          "seo_url": "/classifieds/bicycles/?category=15004"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15005
+          ],
+          "human_name": "Φορτηγό Έως 7.5τ",
+          "human_name_plural": "Φορτηγά Έως 7.5τ",
+          "id": 15005,
+          "admin_only": false,
+          "seo_url": "/classifieds/vans/?category=15005"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15006
+          ],
+          "human_name": "Φορτηγό Άνω Των 7.5τ",
+          "human_name_plural": "Φορτηγά Άνω Των 7.5τ",
+          "id": 15006,
+          "admin_only": false,
+          "seo_url": "/classifieds/trucks/?category=15006"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15007
+          ],
+          "human_name": "Λεωφορείο",
+          "human_name_plural": "Λεωφορεία",
+          "id": 15007,
+          "admin_only": false,
+          "seo_url": "/classifieds/buses/?category=15007"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15008
+          ],
+          "human_name": "Μηχάνημα",
+          "human_name_plural": "Μηχανήματα",
+          "id": 15008,
+          "admin_only": false,
+          "seo_url": "/classifieds/builders/?category=15008"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15009
+          ],
+          "human_name": "Τράκτορας",
+          "human_name_plural": "Τράκτορες",
+          "id": 15009,
+          "admin_only": false,
+          "seo_url": "/classifieds/semitrucks/?category=15009"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15010
+          ],
+          "human_name": "Επικαθήμενο",
+          "human_name_plural": "Επικαθήμενα",
+          "id": 15010,
+          "admin_only": false,
+          "seo_url": "/classifieds/semitrailers/?category=15010"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15011
+          ],
+          "human_name": "Γεωργικό",
+          "human_name_plural": "Γεωργικά",
+          "id": 15011,
+          "admin_only": false,
+          "seo_url": "/classifieds/tractors/?category=15011"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15012
+          ],
+          "human_name": "Κλάρκ",
+          "human_name_plural": "Κλάρκ",
+          "id": 15012,
+          "admin_only": false,
+          "seo_url": "/classifieds/forklifts/?category=15012"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15013
+          ],
+          "human_name": "Ρυμούλκες / Τρέιλερ",
+          "human_name_plural": "Ρυμούλκες / Τρέιλερ",
+          "id": 15013,
+          "admin_only": false,
+          "seo_url": "/classifieds/trailers/?category=15013"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15101,
+            15014
+          ],
+          "human_name": "Ταξί",
+          "human_name_plural": "Ταξί",
+          "id": 15014,
+          "admin_only": false,
+          "seo_url": "/classifieds/taxis/?category=15014"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15102,
+            15015
+          ],
+          "human_name": "Τροχόσπιτο",
+          "human_name_plural": "Τροχόσπιτα",
+          "id": 15015,
+          "admin_only": false,
+          "seo_url": "/classifieds/caravans/?category=15015"
+        },
+        {
+          "category_path_ids": [
+            20001,
+            15000,
+            15102,
+            15016
+          ],
+          "human_name": "Αυτοκινούμενο",
+          "human_name_plural": "Αυτοκινούμενα",
+          "id": 15016,
+          "admin_only": false,
+          "seo_url": "/classifieds/motorhomes/?category=15016"
+        }
+      ]
+    },
+    "mass_actions": {
+      "show_mass_actions": false,
+      "locked_reason": null,
+      "locked": false
+    },
+    "profile": null,
+    "virtual_categories_tree": {
+      "parents": [
+        {
+          "id": 20001,
+          "name": "classifieds",
+          "human_name": "Αγγελίες"
+        },
+        {
+          "id": 15000,
+          "name": "vehicle",
+          "human_name": "Οχήματα"
+        }
+      ],
+      "children": [
+        {
+          "id": 15424,
+          "name": "category:224",
+          "human_name": "Sport Touring"
+        },
+        {
+          "id": 15426,
+          "name": "category:226",
+          "human_name": "Naked"
+        },
+        {
+          "id": 15423,
+          "name": "category:223",
+          "human_name": "Super Sport"
+        },
+        {
+          "id": 15229,
+          "name": "street_bike",
+          "human_name": "Μηχανή Δρόμου"
+        },
+        {
+          "id": 15223,
+          "name": "category:23",
+          "human_name": "Super Motard"
+        },
+        {
+          "id": 15221,
+          "name": "other",
+          "human_name": "Άλλο"
+        },
+        {
+          "id": 15814,
+          "name": "category:614",
+          "human_name": "Cafe Racer"
+        },
+        {
+          "id": 15926,
+          "name": "category:726",
+          "human_name": "Cruiser"
+        },
+        {
+          "id": 15227,
+          "name": "category:27",
+          "human_name": "Motocross"
+        },
+        {
+          "id": 15226,
+          "name": "three_wheel",
+          "human_name": "Τρίτροχη"
+        },
+        {
+          "id": 15230,
+          "name": "category:30",
+          "human_name": "On / Off"
+        },
+        {
+          "id": 15232,
+          "name": "chopper",
+          "human_name": "Τσόπερ"
+        },
+        {
+          "id": 15219,
+          "name": "four_wheel_atv",
+          "human_name": "Τετράτροχη-Atv"
+        },
+        {
+          "id": 15228,
+          "name": "moped",
+          "human_name": "Μοτοποδήλατο"
+        },
+        {
+          "id": 15438,
+          "name": "category:238",
+          "human_name": "Buggy"
+        },
+        {
+          "id": 15854,
+          "name": "mobility_scooter",
+          "human_name": "Αμαξίδιο Ηλεκτρικό"
+        },
+        {
+          "id": 15836,
+          "name": "category:636",
+          "human_name": "Utv Side By Side"
+        },
+        {
+          "id": 15220,
+          "name": "category:20",
+          "human_name": "Custom"
+        },
+        {
+          "id": 15231,
+          "name": "category:31",
+          "human_name": "Enduro"
+        },
+        {
+          "id": 15224,
+          "name": "category:24",
+          "human_name": "Roller / Scooter"
+        },
+        {
+          "id": 15432,
+          "name": "category:232",
+          "human_name": "Mini..moto"
+        },
+        {
+          "id": 15876,
+          "name": "category:676",
+          "human_name": "Trial"
+        },
+        {
+          "id": 15225,
+          "name": "underbone",
+          "human_name": "Παπί"
+        },
+        {
+          "id": 15684,
+          "name": "category:484",
+          "human_name": "Τρέιλερ"
+        }
+      ],
+      "current_category": {
+        "id": 15002,
+        "name": "bike",
+        "human_name": "Μοτοσυκλέτες"
+      },
+      "siblings": [
+        {
+          "id": 15102,
+          "name": "camper",
+          "human_name": "Τροχόσπιτα"
+        },
+        {
+          "id": 15003,
+          "name": "boat",
+          "human_name": "Σκάφη"
+        },
+        {
+          "id": 15100,
+          "name": "hobby",
+          "human_name": "Χόμπι"
+        },
+        {
+          "id": 15001,
+          "name": "car",
+          "human_name": "Αυτοκίνητα"
+        },
+        {
+          "id": 15002,
+          "name": "bike",
+          "human_name": "Μοτοσυκλέτες"
+        },
+        {
+          "id": 15101,
+          "name": "commercial",
+          "human_name": "Επαγγελματικά"
+        }
+      ]
+    },
+    "quick_links": [],
+    "compare": {
+      "ids": []
+    }
+  },
+  "_page": {
+    "seo_url": "/classifieds/bikes/?category=15002",
+    "target_seo_url": "/classifieds/bikes/?category=15002",
+    "external_seo_url": "https://www.car.gr/classifieds/bikes/",
+    "title": "Μοτοσυκλέτες",
+    "metadata": [
+      {
+        "property": "og:description",
+        "content": "Βρες 61.477 αγγελίες για Μοτοσυκλέτες | δες και σύγκρινε τιμές & χαρακτηριστικά, στη μεγαλύτερη online αγορά στην ελλάδα. καθημερινά νέες αγγελίες καινούριων & μεταχειρισμένων"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:image",
+        "content": "https://static-cz.car.gr/nuxt-static/img/og/car.jpg"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Car.gr"
+      },
+      {
+        "property": "og:title",
+        "content": "Μοτοσυκλέτες - Car.gr"
+      },
+      {
+        "property": "og:keywords",
+        "content": "μοτοσυκλέτες, motosykletes, bikes, οχήματα, oximata, vehicles, αγγελίες, aggelies, classifieds"
+      },
+      {
+        "name": "description",
+        "content": "Βρες 61.477 αγγελίες για Μοτοσυκλέτες | δες και σύγκρινε τιμές & χαρακτηριστικά, στη μεγαλύτερη online αγορά στην ελλάδα. καθημερινά νέες αγγελίες καινούριων & μεταχειρισμένων"
+      },
+      {
+        "name": "type",
+        "content": "website"
+      },
+      {
+        "name": "image",
+        "content": "https://static-cz.car.gr/nuxt-static/img/og/car.jpg"
+      },
+      {
+        "name": "title",
+        "content": "Μοτοσυκλέτες - Car.gr"
+      },
+      {
+        "name": "keywords",
+        "content": "μοτοσυκλέτες, motosykletes, bikes, οχήματα, oximata, vehicles, αγγελίες, aggelies, classifieds"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "url": "/quick-search/vehicles/bikes/?category=15002",
+        "text": "Μοτοσυκλέτες",
+        "icon": null
+      }
+    ]
+  }
+}
