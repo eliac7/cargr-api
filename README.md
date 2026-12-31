@@ -351,10 +351,32 @@ The image installs Chromium and Xvfb and runs headed Chromium inside a virtual d
 
 ```bash
 docker build -t cargr-api .
-docker run --rm -p 8000:8000 cargr-api
+docker run --rm -p 127.0.0.1:8000:8000 cargr-api
 ```
 
-**Caveat:** Docker/cloud/datacenter IPs are frequently challenged by car.gr/Cloudflare. With the default transport the container only needs a browser for the occasional on-demand run (headless, session stored at `CARGR_SESSION_PATH=/tmp/cargr/session.json`); `xvfb-run` serves `CARGR_TRANSPORT=browser`. If upstream is blocked, endpoints return `503` while `/health` still responds.
+The API has no built-in authentication (the MCP endpoint at `/mcp` is open too), so do **not** publish port 8000 on a public interface. For local testing on a server, bind it to loopback and use an SSH tunnel:
+
+```bash
+docker run --rm -p 127.0.0.1:8000:8000 cargr-api
+# from your laptop:
+ssh -L 8000:127.0.0.1:8000 user@your-server
+```
+
+### Docker Compose (recommended for a VPS)
+
+`docker-compose.yml` builds the image, restarts on failure, adds a healthcheck, persists the clearance session in a named volume (`/data`), and publishes the port on `127.0.0.1` only.
+
+```bash
+cp .env.example .env   # optional: edit CARGR_* settings
+docker compose up -d --build
+docker compose ps
+docker compose logs -f cargr-api
+curl http://127.0.0.1:8000/health
+```
+
+Requires Docker Compose v2.24+ for the optional `.env` file. Stop with `docker compose down` (the `cargr-session` volume is kept). If you expose the API publicly, put it behind a reverse proxy with HTTPS and authentication.
+
+**Caveat:** Docker/cloud/datacenter IPs are frequently challenged by car.gr/Cloudflare. With the default transport the container only needs a browser for the occasional on-demand run (headless, session stored at `CARGR_SESSION_PATH=/data/session.json`); `xvfb-run` serves `CARGR_TRANSPORT=browser`. If upstream is blocked, endpoints return `503` while `/health` still responds.
 
 ---
 
